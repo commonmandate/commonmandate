@@ -73,4 +73,4 @@ Texts are licensed under [Creative Commons Attribution-ShareAlike 4.0](https://c
 
 ## Contact
 
-Questions, critiques, pilots: open a discussion in the [repository](https://github.com/commonmandate/commonmandate) or write to hello@commonmandate.org.
+Questions, critiques, pilots: open a discussion in the [repository](https://github.com/commonmandate/commonmandate/discussions) or write to hello [at] commonmandate.org.

@@ -74,4 +74,4 @@ Common Mandate 要求每一位提案人申报自己的利益，所以发起人�
 
 ## 联系方式
 
-提问、批评、试点：请在[代码仓库](https://github.com/commonmandate/commonmandate)中发起讨论，或写信至 hello@commonmandate.org。
+提问、批评、试点：请在[代码仓库](https://github.com/commonmandate/commonmandate/discussions)中发起讨论，或写信至 hello [at] commonmandate.org。

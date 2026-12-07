@@ -93,6 +93,22 @@ function langSwitcher(lang, slug, available) {
   return `<details class="lang"><summary aria-label="Language">${esc(config.languages.find((l) => l.code === lang).name)}</summary><ul>${opts}</ul></details>`;
 }
 
+// Keep the contact address out of the HTML source so simple spam harvesters
+// can't collect it. site.js rebuilds a normal mailto link in the browser;
+// without JavaScript, readers see "hello [at] example.org".
+function protectEmail(html) {
+  if (!config.contact) return html;
+  const { user, domain } = config.contact;
+  const email = `${user}@${domain}`;
+  const rev = (x) => x.split('').reverse().join('');
+  const span = `<span class="eml" data-u="${rev(user)}" data-d="${rev(domain)}">${user} [at] ${domain.replace(/\./g, ' [dot] ')}</span>`;
+  const esc = email.replace(/[.]/g, '\\.');
+  return html
+    .replace(new RegExp(`<a href="mailto:${esc}">${esc}</a>`, 'g'), span)
+    .replace(new RegExp(esc, 'g'), span)
+    .replace(new RegExp(`${user} \\[at\\] ${domain.replace(/[.]/g, '\\.')}`, 'g'), span);
+}
+
 function page({ lang, dir, slug, data, html, toc, strings, available, fallback }) {
   const t = (k) => strings[k] || k;
   const title = slug === 'index' ? `${config.siteName} · ${t('tagline')}` : `${data.title} · ${config.siteName}`;
@@ -233,7 +249,7 @@ function build() {
         const html = makeRenderer(toc).parse(body);
         out = page({ lang, dir: meta.dir, slug, data, html, toc, strings, available, fallback });
       }
-      fs.writeFileSync(path.join(outDir, slug === 'index' ? 'index.html' : slug + '.html'), out);
+      fs.writeFileSync(path.join(outDir, slug === 'index' ? 'index.html' : slug + '.html'), protectEmail(out));
       sitemap.push(`${config.baseUrl}/${lang}/${slug === 'index' ? '' : slug + '.html'}`);
     }
   }

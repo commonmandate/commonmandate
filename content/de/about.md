@@ -74,4 +74,4 @@ Die Texte stehen unter der Lizenz [Creative Commons Namensnennung – Weitergabe
 
 ## Kontakt
 
-Fragen, Kritik, Pilotprojekte: Eröffnen Sie eine Diskussion im [Repository](https://github.com/commonmandate/commonmandate) oder schreiben Sie an hello@commonmandate.org.
+Fragen, Kritik, Pilotprojekte: Eröffnen Sie eine Diskussion im [Repository](https://github.com/commonmandate/commonmandate/discussions) oder schreiben Sie an hello [at] commonmandate.org.

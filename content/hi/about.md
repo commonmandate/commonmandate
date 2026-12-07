@@ -74,4 +74,4 @@ Common Mandate हर प्रस्ताव रखने वाले से 
 
 ## संपर्क
 
-सवाल, आलोचना, प्रयोग: [रिपॉज़िटरी](https://github.com/commonmandate/commonmandate) में चर्चा शुरू करें या hello@commonmandate.org पर लिखें।
+सवाल, आलोचना, प्रयोग: [रिपॉज़िटरी](https://github.com/commonmandate/commonmandate/discussions) में चर्चा शुरू करें या hello [at] commonmandate.org पर लिखें।

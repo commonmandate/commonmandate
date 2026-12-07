@@ -3,7 +3,7 @@
   "concept": "Open Governance",
   "baseUrl": "https://commonmandate.org",
   "repoUrl": "https://github.com/commonmandate/commonmandate",
-  "contactEmail": "hello@commonmandate.org",
+  "contact": { "user": "hello", "domain": "commonmandate.org" },
   "defaultLang": "en",
   "languages": [
     { "code": "en", "name": "English", "dir": "ltr" },

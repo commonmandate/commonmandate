@@ -74,4 +74,4 @@ machine: true
 
 ## التواصل
 
-للأسئلة والانتقادات والتجارب: افتح نقاشًا في [المستودع](https://github.com/commonmandate/commonmandate) أو اكتب إلى hello@commonmandate.org.
+للأسئلة والانتقادات والتجارب: افتح نقاشًا في [المستودع](https://github.com/commonmandate/commonmandate/discussions) أو اكتب إلى hello [at] commonmandate.org.

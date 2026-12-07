@@ -22,6 +22,16 @@
     });
   }
 
+  // Rebuild the contact email link (kept out of the HTML source to avoid spam harvesters).
+  document.querySelectorAll('.eml').forEach(function (el) {
+    var r = function (x) { return x.split('').reverse().join(''); };
+    var addr = r(el.getAttribute('data-u')) + '@' + r(el.getAttribute('data-d'));
+    var a = document.createElement('a');
+    a.href = 'mailto:' + addr;
+    a.textContent = addr;
+    el.replaceWith(a);
+  });
+
   // Close the language menu when clicking elsewhere.
   document.addEventListener('click', function (e) {
     document.querySelectorAll('details.lang[open]').forEach(function (d) {

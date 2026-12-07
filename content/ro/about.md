@@ -74,4 +74,4 @@ Textele sunt publicate sub licența [Creative Commons Atribuire-Distribuire în 
 
 ## Contact
 
-Întrebări, critici, proiecte-pilot: deschide o discuție în [depozitul de cod](https://github.com/commonmandate/commonmandate) sau scrie la hello@commonmandate.org.
+Întrebări, critici, proiecte-pilot: deschide o discuție în [depozitul de cod](https://github.com/commonmandate/commonmandate/discussions) sau scrie la hello [at] commonmandate.org.

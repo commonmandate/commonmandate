@@ -74,4 +74,4 @@ Les textes sont publiés sous licence [Creative Commons Attribution - Partage da
 
 ## Contact
 
-Questions, critiques, expériences pilotes : ouvrez une discussion dans le [dépôt](https://github.com/commonmandate/commonmandate) ou écrivez à hello@commonmandate.org.
+Questions, critiques, expériences pilotes : ouvrez une discussion dans le [dépôt](https://github.com/commonmandate/commonmandate/discussions) ou écrivez à hello [at] commonmandate.org.

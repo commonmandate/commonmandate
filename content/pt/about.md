@@ -74,4 +74,4 @@ Os textos estão sob a licença [Creative Commons Atribuição-CompartilhaIgual 
 
 ## Escreva-nos
 
-Perguntas, críticas, projetos-piloto: abra uma discussão no [repositório](https://github.com/commonmandate/commonmandate) ou escreva para hello@commonmandate.org.
+Perguntas, críticas, projetos-piloto: abra uma discussão no [repositório](https://github.com/commonmandate/commonmandate/discussions) ou escreva para hello [at] commonmandate.org.
