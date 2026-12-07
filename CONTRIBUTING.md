@@ -4,7 +4,7 @@ Thank you for helping. Common Mandate improves only through contributions like y
 
 ## Ways to contribute
 
-- **Discuss:** open a GitHub Discussion to question an idea, propose a mechanism or share evidence.
+- **Discuss:** open a [GitHub Discussion](https://github.com/commonmandate/commonmandate/discussions) to question an idea, propose a mechanism or share evidence.
 - **Fix or improve text:** open a pull request against the relevant file in `content/en/`.
 - **Translate:** see `TRANSLATING.md`.
 - **Document a Library entry:** copy `library/TEMPLATE.md` to `library/entries/<country>-<short-name>.md` and fill it in.
@@ -28,7 +28,7 @@ The nine core principles (white paper, Section 3) change only through a slow pro
 
 **Active contributors** are people who have had at least three contributions accepted in the previous six months, use one account, and have confirmed their identity privately to the foundation once it exists. Until the founding council is in place, the founding steward reviews core changes and publishes the reasons for every decision.
 
-Everything else follows ordinary review: a maintainer reviews and merges pull requests that improve accuracy, clarity or coverage.
+Everything else follows ordinary review: a maintainer reviews and merges pull requests that improve accuracy, clarity or coverage. Every pull request must pass the automatic site build and be approved by a maintainer before it is merged; history on `main` can't be rewritten.
 
 ## Licence
 
