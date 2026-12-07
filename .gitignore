@@ -3,3 +3,6 @@ dist/
 
 # Private review notes
 REVIEW*.md
+
+# Private share kit
+SHARE-KIT.md

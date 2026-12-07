@@ -109,6 +109,24 @@ function protectEmail(html) {
     .replace(new RegExp(`${user} \\[at\\] ${domain.replace(/[.]/g, '\\.')}`, 'g'), span);
 }
 
+// Link-preview tags (Open Graph / Twitter) so shared links show a title, text and image.
+function socialMeta({ lang, slug, title, description }) {
+  const url = `${config.baseUrl}/${lang}/${slug === 'index' ? '' : slug + '.html'}`;
+  const img = `${config.baseUrl}/assets/og.png`;
+  return `<meta property="og:site_name" content="${esc(config.siteName)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="${url}">
+<meta property="og:locale" content="${lang}">
+<meta property="og:image" content="${img}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Common Mandate · Open Governance: by all, for all">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="${url}">`;
+}
+
 function page({ lang, dir, slug, data, html, toc, strings, available, fallback }) {
   const t = (k) => strings[k] || k;
   const title = slug === 'index' ? `${config.siteName} · ${t('tagline')}` : `${data.title} · ${config.siteName}`;
@@ -140,9 +158,7 @@ function page({ lang, dir, slug, data, html, toc, strings, available, fallback }
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(data.description || t('tagline'))}">
-<meta property="og:title" content="${esc(data.title || config.siteName)}">
-<meta property="og:description" content="${esc(data.description || t('tagline'))}">
-<meta property="og:type" content="website">
+${socialMeta({ lang, slug, title: slug === 'index' ? `${config.siteName} · ${t('tagline')}` : (data.title || config.siteName), description: data.description || t('tagline') })}
 <meta name="theme-color" content="#0e5e63">
 ${alternates}
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -195,6 +211,7 @@ function deck({ lang, dir, data, body, strings }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(data.title)} · ${config.siteName}</title>
 <meta name="description" content="${esc(data.description || '')}">
+${socialMeta({ lang, slug: 'presentation', title: data.title, description: data.description || '' })}
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/deck.css">
 </head>
@@ -258,7 +275,9 @@ function build() {
   const langList = JSON.stringify(available);
   fs.writeFileSync(path.join(DIST, 'index.html'), `<!doctype html>
 <html lang="${DEFAULT}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${config.siteName}</title>
+<title>${config.siteName} · Open Governance: by all, for all</title>
+<meta name="description" content="An open-source, step-by-step blueprint for democracies where citizens decide what is needed and how, and every coin of public money is visible.">
+${socialMeta({ lang: DEFAULT, slug: 'index', title: `${config.siteName} · Open Governance: by all, for all`, description: 'An open-source, step-by-step blueprint for democracies where citizens decide what is needed and how, and every coin of public money is visible.' }).split(`${config.baseUrl}/${DEFAULT}/"`).join(`${config.baseUrl}/"`)}
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 <script>(function(){var a=${langList},d="${DEFAULT}",p=(navigator.languages||[navigator.language||d]);for(var i=0;i<p.length;i++){var c=String(p[i]).slice(0,2).toLowerCase();if(a.indexOf(c)>-1){d=c;break}}location.replace(d+"/")})();</script>
