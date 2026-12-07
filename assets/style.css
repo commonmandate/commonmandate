@@ -37,10 +37,12 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.65 var(--font); overflow-x: hidden; }
+/* Large monitors: scale the text gently with the screen, capped at 20px. */
+@media (min-width: 1400px) { body { font-size: clamp(17px, calc(10px + .5vw), 20px); } }
 a { color: var(--brand); text-underline-offset: .18em; }
 a:hover { color: var(--brand-2); }
 img, svg { max-width: 100%; }
-.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+.wrap { width: 100%; max-width: clamp(1120px, 84vw, 1560px); margin: 0 auto; padding: 0 16px; }
 @media (min-width: 720px) { .wrap { padding: 0 28px; } }
 .skip { position: absolute; inset-inline-start: 8px; top: 8px; transform: translateY(-300%); background: var(--surface); padding: .5rem 1rem; z-index: 99; }
 .skip:focus { transform: none; }
@@ -81,7 +83,7 @@ img, svg { max-width: 100%; }
 }
 
 /* Prose */
-.prose { max-width: 72ch; margin: 0 auto; padding: 2.5rem 0 4rem; overflow-wrap: break-word; }
+.prose { max-width: clamp(72ch, 52vw, 96ch); margin: 0 auto; padding: 2.5rem 0 4rem; overflow-wrap: break-word; }
 .prose a { overflow-wrap: anywhere; }
 .prose h1 { font-family: var(--serif); font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.12; letter-spacing: -.015em; margin: .2em 0 .5em; }
 .prose h2 { font-family: var(--serif); font-size: clamp(1.45rem, 3.2vw, 1.85rem); line-height: 1.25; margin: 2.4em 0 .6em; padding-top: .6em; border-top: 1px solid var(--line); }
@@ -114,7 +116,7 @@ tr:last-child td { border-bottom: 0; }
 
 /* White paper layout */
 .paper { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
-.paper .prose { margin: 0; max-width: 74ch; }
+.paper .prose { margin: 0; max-width: clamp(74ch, 50vw, 100ch); }
 .toc { font-size: .9rem; }
 .toc summary { font-weight: 700; cursor: pointer; padding: .5rem 0; }
 .toc ol { list-style: none; padding: 0; margin: 0; }
@@ -131,10 +133,10 @@ tr:last-child td { border-bottom: 0; }
 
 /* Home */
 .home { padding-bottom: 3rem; }
-.hero { padding: clamp(3rem, 8vw, 6rem) 0 clamp(2rem, 5vw, 3.5rem); max-width: 860px; }
+.hero { padding: clamp(3rem, 8vw, 6rem) 0 clamp(2rem, 5vw, 3.5rem); max-width: clamp(860px, 62vw, 1180px); }
 .hero h1 { font-family: var(--serif); font-size: clamp(2.3rem, 6.5vw, 4.1rem); line-height: 1.05; letter-spacing: -.02em; margin: .35em 0 .4em; }
 .hero h1 em { font-style: normal; color: var(--brand); }
-.hero p.lead { font-size: clamp(1.1rem, 2.4vw, 1.3rem); color: var(--ink-2); max-width: 62ch; margin: 0 0 1.8rem; }
+.hero p.lead { font-size: clamp(1.1rem, 2.4vw, 1.3rem); color: var(--ink-2); max-width: clamp(62ch, 46vw, 80ch); margin: 0 0 1.8rem; }
 .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; font-weight: 700; color: var(--brand); margin: 0; }
 .btns { display: flex; flex-wrap: wrap; gap: .7rem; }
 .btn { display: inline-block; padding: .75rem 1.2rem; border-radius: 10px; text-decoration: none; font-weight: 600; border: 1px solid var(--line); color: var(--ink); background: var(--surface); }
@@ -144,8 +146,8 @@ tr:last-child td { border-bottom: 0; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn.primary { color: #0b1a1b; } }
 .btn.primary:hover { background: var(--brand-2); color: #fff; }
 .band { padding: clamp(2.2rem, 6vw, 4rem) 0; border-top: 1px solid var(--line); }
-.band h2 { font-family: var(--serif); font-size: clamp(1.6rem, 3.8vw, 2.3rem); line-height: 1.15; margin: .3em 0 .5em; letter-spacing: -.01em; max-width: 26ch; }
-.band > p { color: var(--ink-2); max-width: 68ch; font-size: 1.08rem; }
+.band h2 { font-family: var(--serif); font-size: clamp(1.6rem, 3.8vw, 2.3rem); line-height: 1.15; margin: .3em 0 .5em; letter-spacing: -.01em; max-width: 34ch; }
+.band > p { color: var(--ink-2); max-width: clamp(68ch, 50vw, 92ch); font-size: 1.08rem; }
 .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 1.6rem; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem 1.25rem; box-shadow: var(--shadow); }
 .card h3 { margin: .1em 0 .4em; font-size: 1.08rem; }
