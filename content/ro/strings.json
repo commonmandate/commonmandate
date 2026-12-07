@@ -21,5 +21,6 @@
   "deck.prev": "Slide-ul anterior",
   "deck.next": "Slide-ul următor",
   "deck.fullscreen": "Ecran complet",
-  "deck.hint": "Folosește ← → sau atinge ecranul pentru a trece de la un slide la altul. Apasă F pentru ecran complet. Tipărește pagina pentru a o salva ca PDF."
+  "deck.exit": "Înapoi la site",
+  "deck.hint": "Folosește ← → sau atinge ecranul pentru a trece de la un slide la altul. Apasă F pentru ecran complet și Esc pentru a reveni pe site. Tipărește pagina pentru a o salva ca PDF."
 }

@@ -21,5 +21,6 @@
   "deck.prev": "Diapositiva anterior",
   "deck.next": "Diapositiva siguiente",
   "deck.fullscreen": "Pantalla completa",
-  "deck.hint": "Usa ← → o toca la pantalla para pasar de una diapositiva a otra. Pulsa F para pantalla completa. Imprime para guardar como PDF."
+  "deck.exit": "Volver al sitio",
+  "deck.hint": "Usa ← → o toca la pantalla para pasar de una diapositiva a otra. Pulsa F para pantalla completa y Esc para volver al sitio. Imprime para guardar como PDF."
 }

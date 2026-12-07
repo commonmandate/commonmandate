@@ -21,5 +21,6 @@
   "deck.prev": "Slide anterior",
   "deck.next": "Próximo slide",
   "deck.fullscreen": "Modo de apresentação",
-  "deck.hint": "Use ← → ou toque para mudar de slide. Use a tecla F para o modo de apresentação. Para guardar em PDF, use a opção de imprimir."
+  "deck.exit": "Voltar ao site",
+  "deck.hint": "Use ← → ou toque para mudar de slide. Use a tecla F para o modo de apresentação e Esc para voltar ao site. Para guardar em PDF, use a opção de imprimir."
 }

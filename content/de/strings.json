@@ -21,5 +21,6 @@
   "deck.prev": "Vorherige Folie",
   "deck.next": "Nächste Folie",
   "deck.fullscreen": "Vollbild",
-  "deck.hint": "Mit ← → oder durch Antippen zwischen den Folien wechseln. F drücken für Vollbild. Drucken, um als PDF zu speichern."
+  "deck.exit": "Zurück zur Website",
+  "deck.hint": "Mit ← → oder durch Antippen zwischen den Folien wechseln. F drücken für Vollbild, Esc für die Rückkehr zur Website. Drucken, um als PDF zu speichern."
 }

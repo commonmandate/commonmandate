@@ -21,5 +21,6 @@
   "deck.prev": "上一张",
   "deck.next": "下一张",
   "deck.fullscreen": "全屏",
-  "deck.hint": "使用 ← → 键或轻点屏幕切换幻灯片。按 F 键全屏。打印即可另存为 PDF。"
+  "deck.exit": "返回网站",
+  "deck.hint": "使用 ← → 键或轻点屏幕切换幻灯片。按 F 键全屏，按 Esc 键返回网站。打印即可另存为 PDF。"
 }

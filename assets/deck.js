@@ -37,6 +37,10 @@
     else if (e.key === 'Home') show(0);
     else if (e.key === 'End') show(slides.length - 1);
     else if (e.key === 'f' || e.key === 'F') full();
+    else if (e.key === 'Escape' && !document.fullscreenElement) {
+      var exit = document.querySelector('.deck-exit');
+      if (exit) location.href = exit.getAttribute('href');
+    }
   });
 
   document.querySelector('.deck').addEventListener('click', function (e) {

@@ -21,5 +21,6 @@
   "deck.prev": "Diapositive précédente",
   "deck.next": "Diapositive suivante",
   "deck.fullscreen": "Plein écran",
-  "deck.hint": "Utilisez ← → ou touchez l’écran pour passer d’une diapositive à l’autre. Appuyez sur F pour le plein écran. Imprimez pour enregistrer en PDF."
+  "deck.exit": "Retour au site",
+  "deck.hint": "Utilisez ← → ou touchez l’écran pour passer d’une diapositive à l’autre. Appuyez sur F pour le plein écran et sur Échap pour revenir au site. Imprimez pour enregistrer en PDF."
 }

@@ -23,8 +23,8 @@ function slugify(text) {
     .toLowerCase()
     .replace(/<[^>]+>/g, '')
     .replace(/&[a-z]+;/g, '')
-    .normalize('NFKD').replace(/[̀-ͯ]/g, '')
-    .replace(/[^\p{L}\p{N}\s-]/gu, '')
+    .normalize('NFKD').replace(/[\u0300-\u036f]/g, '').normalize('NFC')
+    .replace(/[^\p{L}\p{M}\p{N}\s-]/gu, '')
     .trim()
     .replace(/\s+/g, '-')
     .replace(/-+/g, '-') || 'section';
@@ -183,11 +183,11 @@ function deck({ lang, dir, data, body, strings }) {
 <link rel="stylesheet" href="../assets/deck.css">
 </head>
 <body>
+<a class="deck-exit" href="./" title="${esc(t('deck.exit'))} (Esc)"><span aria-hidden="true">${dir === 'rtl' ? '→' : '←'}</span> ${esc(t('deck.exit'))}</a>
 <div class="deck" aria-live="polite">
 ${sections}
 </div>
 <div class="deck-ui">
-  <a class="deck-home" href="./">← ${config.siteName}</a>
   <div class="deck-progress"><span></span></div>
   <div class="deck-controls">
     <button type="button" data-act="prev" aria-label="${esc(t('deck.prev'))}">‹</button>

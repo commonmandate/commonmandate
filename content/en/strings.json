@@ -21,5 +21,6 @@
   "deck.prev": "Previous slide",
   "deck.next": "Next slide",
   "deck.fullscreen": "Fullscreen",
-  "deck.hint": "Use ← → or tap to move between slides. Press F for fullscreen. Print to save as PDF."
+  "deck.exit": "Back to the site",
+  "deck.hint": "Use ← → or tap to move between slides. Press F for fullscreen, Esc to return to the site. Print to save as PDF."
 }

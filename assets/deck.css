@@ -54,12 +54,13 @@ html, body { margin: 0; height: 100%; background: #0a1218; color: var(--ink); fo
 
 .deck-ui { position: fixed; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 16px; padding: 10px 16px; font-size: 14px; color: #9fb0bf; z-index: 5; opacity: .25; transition: opacity .2s; }
 .deck-ui:hover, .deck-ui:focus-within { opacity: 1; }
-.deck-home { color: #9fb0bf; text-decoration: none; }
+.deck-exit { position: fixed; top: 12px; inset-inline-start: 12px; z-index: 6; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px; background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.18); color: #e6edf3; font-size: 14px; text-decoration: none; opacity: .8; transition: opacity .2s, background .2s; }
+.deck-exit:hover, .deck-exit:focus-visible { opacity: 1; background: rgba(255,255,255,.18); }
 .deck-progress { flex: 1; height: 3px; background: rgba(255,255,255,.12); border-radius: 2px; overflow: hidden; }
 .deck-progress span { display: block; height: 100%; width: 0; background: var(--brand); transition: width .25s; }
 .deck-controls { display: flex; align-items: center; gap: 6px; }
 .deck-controls button { background: rgba(255,255,255,.08); color: #e6edf3; border: 1px solid rgba(255,255,255,.15); border-radius: 8px; width: 34px; height: 30px; font-size: 16px; cursor: pointer; }
-.deck-hint { position: fixed; top: 10px; left: 0; right: 0; text-align: center; margin: 0; font-size: 13px; color: #9fb0bf; opacity: .8; transition: opacity 1s; pointer-events: none; padding: 0 16px; }
+.deck-hint { position: fixed; top: 56px; left: 0; right: 0; text-align: center; margin: 0; font-size: 13px; color: #9fb0bf; opacity: .8; transition: opacity 1s; pointer-events: none; padding: 0 16px; }
 .deck-hint.hide { opacity: 0; }
 
 @media print {
@@ -67,6 +68,6 @@ html, body { margin: 0; height: 100%; background: #0a1218; color: var(--ink); fo
   html, body { overflow: visible; height: auto; background: var(--bg); }
   .deck { position: static; display: block; }
   .slide { position: relative; display: flex !important; transform: none !important; page-break-after: always; break-after: page; }
-  .deck-ui, .deck-hint { display: none; }
+  .deck-ui, .deck-hint, .deck-exit { display: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
