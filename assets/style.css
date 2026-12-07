@@ -42,8 +42,8 @@ a:hover { color: var(--brand-2); }
 img, svg { max-width: 100%; }
 .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 @media (min-width: 720px) { .wrap { padding: 0 28px; } }
-.skip { position: absolute; left: -999px; top: 8px; background: var(--surface); padding: .5rem 1rem; z-index: 99; }
-.skip:focus { left: 8px; }
+.skip { position: absolute; inset-inline-start: 8px; top: 8px; transform: translateY(-300%); background: var(--surface); padding: .5rem 1rem; z-index: 99; }
+.skip:focus { transform: none; }
 .muted { color: var(--muted); }
 .small { font-size: .9rem; color: var(--muted); }
 .card .status { margin-top: .6rem; font-size: .88rem; color: var(--muted); }

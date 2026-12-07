@@ -13,6 +13,10 @@ Common Mandate should be readable in every language. Translating needs no coding
 7. In `presentation.md`, keep the `---` lines that separate slides and the `<!-- class: ... -->` markers.
 8. Run `npm run build` and check your pages with `npm run serve`, then open a pull request.
 
+## AI-assisted first drafts
+
+Some pages start as AI-assisted translations. They carry `machine: true` in their header block, which shows readers a notice that the page hasn't been checked by a native speaker yet. If you review such a page and are satisfied with it, remove the `machine: true` line in your pull request.
+
 ## Guidelines
 
 - **Meaning over words.** Translate for a citizen of your country, not word for word.

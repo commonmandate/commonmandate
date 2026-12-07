@@ -13,6 +13,8 @@
   "contents": "Contents",
   "notTranslated": "This page has not been translated into your language yet, so it is shown in English.",
   "helpTranslate": "Help translate it.",
+  "machineTranslated": "This page was translated with the help of AI and has not yet been checked by a native speaker.",
+  "helpReview": "Help review it.",
   "footer.license": "Text licensed <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>: copy it, adapt it, improve it, and share your improvements the same way. Code licensed MIT.",
   "footer.source": "Source on GitHub",
   "footer.privacy": "No cookies, no trackers, no analytics, no third-party requests.",

@@ -103,7 +103,9 @@ function page({ lang, dir, slug, data, html, toc, strings, available, fallback }
   const alternates = available.map((l) => `<link rel="alternate" hreflang="${l}" href="${config.baseUrl}/${l}/${slug === 'index' ? '' : slug + '.html'}">`).join('');
   const fallbackNote = fallback
     ? `<div class="notice">${esc(t('notTranslated'))} <a href="${config.repoUrl}/blob/main/TRANSLATING.md">${esc(t('helpTranslate'))}</a></div>`
-    : '';
+    : data.machine
+      ? `<div class="notice">${esc(t('machineTranslated'))} <a href="${config.repoUrl}/blob/main/TRANSLATING.md">${esc(t('helpReview'))}</a></div>`
+      : '';
 
   let main;
   if (data.layout === 'paper' && toc.length) {
