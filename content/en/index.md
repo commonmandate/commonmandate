@@ -20,7 +20,7 @@ layout: home
 <h2>Good people inside a bad system still lose.</h2>
 <p>In almost every democracy, one person's agenda can shake a country, public wealth leaks to insiders, and reforms whose costs come before their benefits are easy to block. That isn't because people are bad. It's because the system makes greed easy and accountability hard.</p>
 <div class="compare">
-<div class="card old"><h3>Today</h3><ul><li>You vote for a person or party, then hope</li><li>Plans appear after the election</li><li>Costs and contracts are hard to see</li><li>Public assets can be sold behind closed doors</li><li>One leader can destabilise everything</li></ul></div>
+<div class="card old"><h3>Today</h3><ul><li>You vote for a person or party, then hope</li><li>Election programmes are vague, rarely costed and not binding</li><li>Costs and contracts are hard to see</li><li>Public assets can be sold behind closed doors</li><li>One leader can destabilise everything</li></ul></div>
 <div class="card new"><h3>With Common Mandate</h3><ul><li>You also vote on needs and concrete plans</li><li>Every plan shows cost, who pays, why now and when</li><li>Contracts and payments are public, with personal data protected</li><li>Major public assets sold only after independent valuation and real competition</li><li>Power spread out, every office accountable</li></ul></div>
 </div>
 </section>
