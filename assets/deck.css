@@ -1,0 +1,72 @@
+/* Common Mandate presentation deck. 16:9 slides scaled to the viewport; prints one slide per page. */
+:root {
+  --bg: #0f1b24; --ink: #f2f4f6; --ink-2: #b8c4cf; --brand: #5cc3c4; --accent: #f0a94a;
+  --card: rgba(255,255,255,.06); --line: rgba(255,255,255,.14);
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0a1218; color: var(--ink); font-family: var(--font); overflow: hidden; }
+.deck { position: fixed; inset: 0; display: grid; place-items: center; }
+.slide {
+  position: absolute; width: 1280px; height: 720px; padding: 64px 84px 60px;
+  background: radial-gradient(1200px 600px at 85% -10%, rgba(92,195,196,.16), transparent 60%), var(--bg);
+  display: none; transform-origin: center center; overflow: hidden;
+}
+.slide.current { display: flex; }
+.slide-inner { margin: auto 0; width: 100%; }
+.slide h1 { font-family: var(--serif); font-size: 72px; line-height: 1.04; letter-spacing: -.02em; margin: 0 0 24px; }
+.slide h2 { font-family: var(--serif); font-size: 50px; line-height: 1.1; letter-spacing: -.015em; margin: 0 0 28px; }
+.slide h3 { font-size: 26px; margin: 0 0 10px; color: var(--brand); }
+.slide p, .slide li { font-size: 27px; line-height: 1.45; color: var(--ink-2); }
+.slide p { margin: 0 0 18px; }
+.slide ul, .slide ol { margin: 0; padding-left: 1.1em; }
+.slide li { margin: 0 0 12px; }
+.slide li::marker { color: var(--brand); }
+.slide strong { color: var(--ink); }
+.slide em { color: var(--accent); font-style: normal; }
+.slide a { color: var(--brand); }
+.slide blockquote { margin: 0; font-family: var(--serif); font-size: 46px; line-height: 1.25; color: var(--ink); border-left: 6px solid var(--accent); padding-left: 32px; }
+.slide blockquote p { font-size: inherit; color: inherit; margin: 0; }
+.slide .eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: 18px; font-weight: 700; color: var(--brand); margin-bottom: 18px; }
+.slide .small { font-size: 20px; }
+.slide.title { background: radial-gradient(900px 700px at 80% 20%, rgba(240,169,74,.18), transparent 60%), radial-gradient(900px 600px at 10% 110%, rgba(92,195,196,.22), transparent 60%), var(--bg); }
+.slide.title h1 { font-size: 96px; }
+.slide.center .slide-inner { text-align: center; }
+.slide.center blockquote { border: 0; padding: 0; }
+.cols { display: grid; grid-template-columns: repeat(var(--n, 2), 1fr); gap: 28px; }
+.cols.c3 { --n: 3; } .cols.c4 { --n: 4; }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 24px; }
+.box p, .box li { font-size: 22px; margin-bottom: 8px; }
+.box.hl { border-color: var(--brand); }
+.box.dim { opacity: .75; }
+.big { font-family: var(--serif); font-size: 50px; color: var(--accent); line-height: 1; margin-bottom: 8px; }
+.pc { border: 2px solid var(--ink-2); border-radius: 16px; overflow: hidden; font-size: 21px; }
+.pc div { display: grid; grid-template-columns: 170px 1fr; border-top: 1px solid var(--line); }
+.pc div:first-child { border-top: 0; }
+.pc b, .pc span { padding: 9px 18px; }
+.pc b { color: var(--brand); font-size: 16px; letter-spacing: .08em; text-transform: uppercase; align-self: center; }
+.pc span { color: var(--ink); }
+.levels { display: flex; flex-direction: column; gap: 10px; }
+.levels div { border-radius: 12px; padding: 12px 22px; font-size: 22px; background: var(--card); border: 1px solid var(--line); }
+.levels div b { color: var(--accent); margin-right: 10px; }
+.slide .num { position: absolute; right: 40px; bottom: 26px; font-size: 16px; color: rgba(255,255,255,.35); }
+
+.deck-ui { position: fixed; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 16px; padding: 10px 16px; font-size: 14px; color: #9fb0bf; z-index: 5; opacity: .25; transition: opacity .2s; }
+.deck-ui:hover, .deck-ui:focus-within { opacity: 1; }
+.deck-home { color: #9fb0bf; text-decoration: none; }
+.deck-progress { flex: 1; height: 3px; background: rgba(255,255,255,.12); border-radius: 2px; overflow: hidden; }
+.deck-progress span { display: block; height: 100%; width: 0; background: var(--brand); transition: width .25s; }
+.deck-controls { display: flex; align-items: center; gap: 6px; }
+.deck-controls button { background: rgba(255,255,255,.08); color: #e6edf3; border: 1px solid rgba(255,255,255,.15); border-radius: 8px; width: 34px; height: 30px; font-size: 16px; cursor: pointer; }
+.deck-hint { position: fixed; top: 10px; left: 0; right: 0; text-align: center; margin: 0; font-size: 13px; color: #9fb0bf; opacity: .8; transition: opacity 1s; pointer-events: none; padding: 0 16px; }
+.deck-hint.hide { opacity: 0; }
+
+@media print {
+  @page { size: 1280px 720px; margin: 0; }
+  html, body { overflow: visible; height: auto; background: var(--bg); }
+  .deck { position: static; display: block; }
+  .slide { position: relative; display: flex !important; transform: none !important; page-break-after: always; break-after: page; }
+  .deck-ui, .deck-hint { display: none; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

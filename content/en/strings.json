@@ -1,0 +1,23 @@
+{
+  "tagline": "Open Governance: by all, for all",
+  "nav.index": "Home",
+  "nav.manifesto": "Manifesto",
+  "nav.white-paper": "White paper",
+  "nav.presentation": "Presentation",
+  "nav.library": "Library",
+  "nav.contribute": "Contribute",
+  "nav.about": "About",
+  "menu": "Menu",
+  "skip": "Skip to content",
+  "theme": "Switch light/dark theme",
+  "contents": "Contents",
+  "notTranslated": "This page has not been translated into your language yet, so it is shown in English.",
+  "helpTranslate": "Help translate it.",
+  "footer.license": "Text licensed <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>: copy it, adapt it, improve it, and share your improvements the same way. Code licensed MIT.",
+  "footer.source": "Source on GitHub",
+  "footer.privacy": "No cookies, no trackers, no analytics, no third-party requests.",
+  "deck.prev": "Previous slide",
+  "deck.next": "Next slide",
+  "deck.fullscreen": "Fullscreen",
+  "deck.hint": "Use ← → or tap to move between slides. Press F for fullscreen. Print to save as PDF."
+}

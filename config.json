@@ -1,0 +1,20 @@
+{
+  "siteName": "Common Mandate",
+  "concept": "Open Governance",
+  "baseUrl": "https://commonmandate.org",
+  "repoUrl": "https://github.com/commonmandate/commonmandate",
+  "contactEmail": "hello@commonmandate.org",
+  "defaultLang": "en",
+  "languages": [
+    { "code": "en", "name": "English", "dir": "ltr" },
+    { "code": "es", "name": "Español", "dir": "ltr" },
+    { "code": "fr", "name": "Français", "dir": "ltr" },
+    { "code": "de", "name": "Deutsch", "dir": "ltr" },
+    { "code": "pt", "name": "Português", "dir": "ltr" },
+    { "code": "ar", "name": "العربية", "dir": "rtl" },
+    { "code": "zh", "name": "中文", "dir": "ltr" },
+    { "code": "hi", "name": "हिन्दी", "dir": "ltr" },
+    { "code": "ro", "name": "Română", "dir": "ltr" }
+  ],
+  "nav": ["index", "manifesto", "white-paper", "presentation", "library", "contribute", "about"]
+}

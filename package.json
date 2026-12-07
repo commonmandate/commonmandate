@@ -1,0 +1,15 @@
+{
+  "name": "commonmandate",
+  "version": "0.1.0",
+  "description": "Common Mandate: open governance, by all, for all",
+  "scripts": {
+    "build": "node build.js",
+    "serve": "node build.js && npx --yes http-server@14.1.1 dist -p 8080 -c-1"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "marked": "^12.0.2"
+  },
+  "private": true
+}

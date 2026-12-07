@@ -1,0 +1,5 @@
+node_modules/
+dist/
+
+# Private review notes
+REVIEW*.md
