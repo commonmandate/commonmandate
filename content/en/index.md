@@ -61,7 +61,7 @@ layout: home
 <div class="grid">
 <div class="card"><h3>Switzerland</h3><p>Citizens vote directly on issues several times a year, inside a system that still has parties and a parliament.</p><p class="status">Running for over a century.</p></div>
 <div class="card"><h3>Ireland</h3><p>Randomly selected citizens helped settle questions politicians had avoided for decades.</p><p class="status">In 2024, two referendums that followed an assembly were rejected: a lesson in what happens between an assembly and the ballot.</p></div>
-<div class="card"><h3>Ukraine</h3><p>ProZorro put public procurement online. The EBRD, an early backer, estimates over US$8.7 billion in savings.</p><p class="status">Wartime exemptions have moved a large share of contracts outside open tendering.</p></div>
+<div class="card"><h3>Ukraine</h3><p>ProZorro put public procurement online. The EBRD, an early backer, estimates over US$8.7 billion in savings.</p><p class="status">Under wartime rules, nearly 28% of contract value is awarded directly, without competition.</p></div>
 <div class="card"><h3>Estonia</h3><p>Virtually all state services online, with tax returns filed in minutes.</p><p class="status">Running. Proven in a small, high-trust country.</p></div>
 <div class="card"><h3>Porto Alegre, Brazil</h3><p>The first large participatory budget, copied in over 11,000 places.</p><p class="status">Faded and was suspended in 2017. Paris held its 11th edition in 2025.</p></div>
 <div class="card"><h3>Norway</h3><p>Oil wealth held in a fund for all citizens, worth about US$2.3 trillion, with a strict spending rule.</p><p class="status">Running.</p></div>
