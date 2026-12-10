@@ -76,7 +76,7 @@ layout: home
 <div class="card"><div class="num">1</div><h3>Transparent</h3><p>Open spending, red-flag monitoring, a public list of public assets.</p></div>
 <div class="card"><div class="num">2</div><h3>Participatory</h3><p>Citizen budgets and citizens' assemblies.</p></div>
 <div class="card"><div class="num">3</div><h3>Proposal-based</h3><p>Proposal Cards, independent costing, forecast records.</p></div>
-<div class="card"><div class="num">4</div><h3>Needs-driven <span class="flag">To be tested</span></h3><p>Binding votes on plans, alongside a parliament. Only after Level 3 has proven itself.</p></div>
+<div class="card"><div class="num">4</div><h3>Needs-driven <span class="flag">To be tested</span></h3><p>Binding votes on major new projects, alongside a parliament. Only after Level 3 has proven itself.</p></div>
 <div class="card"><div class="num">5</div><h3>Citizen-led <span class="flag">To be tested</span></h3><p>More decisions by citizens directly, if Level 4 works.</p></div>
 </div>
 </section>

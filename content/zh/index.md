@@ -77,7 +77,7 @@ machine: true
 <div class="card"><div class="num">1</div><h3>透明</h3><p>公开支出，监测可疑迹象，公开列出公共资产。</p></div>
 <div class="card"><div class="num">2</div><h3>参与</h3><p>公民预算和公民议事会。</p></div>
 <div class="card"><div class="num">3</div><h3>以提案为基础</h3><p>提案卡、独立成本核算、预测记录。</p></div>
-<div class="card"><div class="num">4</div><h3>以需求为导向 <span class="flag">有待检验</span></h3><p>与议会并行，对计划进行有约束力的投票。只有在第 3 级证明有效之后才推行。</p></div>
+<div class="card"><div class="num">4</div><h3>以需求为导向 <span class="flag">有待检验</span></h3><p>与议会并行，对重大新建项目进行有约束力的投票。只有在第 3 级证明有效之后才推行。</p></div>
 <div class="card"><div class="num">5</div><h3>由公民主导 <span class="flag">有待检验</span></h3><p>如果第 4 级行之有效，就由公民直接做出更多决定。</p></div>
 </div>
 </section>

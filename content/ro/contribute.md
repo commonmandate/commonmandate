@@ -35,6 +35,8 @@ Trimite [manifestul](manifesto.html) unei persoane căreia îi pasă de țara ei
 
 Pionierii sunt primării, regiuni, instituții publice și oficialii care le conduc, din orice familie politică, care **testează o piesă din Common Mandate în lumea reală** și publică rezultatele.
 
+**Primul test real recomandat:** o localitate cu aproximativ 15.000–20.000 de alegători, care se confruntă cu o problemă bugetară reală. Reunești o adunare cetățenească trasă la sorți care să analizeze întregul buget, scrii fișe ale propunerilor pentru variante și îi lași pe locuitori să voteze unul sau două proiecte de investiții importante. Afli ce funcționează doar punându-l în practică, iar o problemă reală le dă tuturor un motiv să participe.
+
 Primele proiecte-pilot potrivite, care nu necesită modificarea Constituției:
 
 | Proiect-pilot | Ce faci | Nivel de maturitate |
@@ -44,6 +46,7 @@ Primele proiecte-pilot potrivite, care nu necesită modificarea Constituției:
 | Regula bunurilor publice | Te angajezi că niciun bun public peste o anumită valoare nu este vândut sau concesionat fără două evaluări independente, cel puțin trei ofertanți și un contract publicat | 1 |
 | Buget participativ | Îi lași pe locuitori să decidă cum se cheltuiesc 5–10% din bugetul local de investiții | 2 |
 | Adunare cetățenească | Reunești locuitori trași la sorți și plătiți pentru o singură problemă locală dificilă și te angajezi să le răspunzi public | 2 |
+| Adunare cetățenească pentru buget | Le ceri unor locuitori trași la sorți și plătiți să analizeze întregul buget local și răspunzi public la fiecare recomandare | 2–3 |
 | Fișe ale propunerilor | Ceri fișa propunerii, cu 12 câmpuri, pentru deciziile importante ale consiliului local, cu o estimare independentă a costurilor | 3 |
 
 Localitățile mici (de exemplu, sub 10.000 de locuitori) pot folosi o formă mai simplă: o fișă a propunerii cu o estimare publică a costurilor, decisă într-o adunare publică a locuitorilor, fără adunări cetățenești sau grupuri de analiză.

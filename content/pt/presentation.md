@@ -62,13 +62,13 @@ Governo aberto: por todos, para todos
 
 <div class="pc">
 <div><b>O quê</b><span>Espera na urgência: de 6 horas para menos de 2</span></div>
-<div><b>Como</b><span>Opção C: 40 clínicas de família, noites e fins de semana</span></div>
-<div><b>Custo</b><span>30M para instalar + 10M/ano, mais reserva de 15%</span></div>
-<div><b>Quem paga</b><span>Verba das estradas; depois taxa de cerca de 8/ano por adulto</span></div>
+<div><b>Como</b><span>Opção B: centro de atendimento urgente, dia e noite</span></div>
+<div><b>Custo</b><span>Obra 60M + reserva 15%; 9M/ano a funcionar</span></div>
+<div><b>Por pessoa</b><span>Cerca de 120 uma vez, e 18/ano</span></div>
+<div><b>Quem paga</b><span>Empréstimo regional a 20 anos; funcionamento pela saúde</span></div>
 <div><b>Nada fazer</b><span>Espera sobe a cerca de 8 horas. Não agir também custa.</span></div>
-<div><b>Riscos</b><span>Difícil contratar médicos. Plano B: pagar mais à noite.</span></div>
-<div><b>Medido por</b><span>Instituto regional de estatística, mensal</span></div>
-<div><b>Interesses</b><span>Escrito por associação de médicos</span></div>
+<div><b>Riscos</b><span>Atrasos, contratação. Plano B: abrir em duas fases.</span></div>
+<div><b>Interesses</b><span>Proposto pelo hospital; nenhuma empresa concorrente</span></div>
 </div>
 
 ---
@@ -135,7 +135,7 @@ Governo aberto: por todos, para todos
 ## O que pode falhar, e as nossas respostas
 
 <div class="cols">
-<div class="box"><p><strong>Poder passa a quem nomeia</strong><br>Vários nomeadores, mandatos fixos</p><p><strong>Orçamentos irrealistas</strong><br>Limite anual; custo e receita numa só pergunta</p><p><strong>Captura por baixa participação</strong><br>Apoio suficiente do eleitorado, ou nada muda</p></div>
+<div class="box"><p><strong>Poder passa a quem nomeia</strong><br>Vários nomeadores, mandatos fixos</p><p><strong>Orçamentos irrealistas</strong><br>Painel de cidadãos revê todo o orçamento; limite anual</p><p><strong>Captura por baixa participação</strong><br>Apoio suficiente do eleitorado, ou nada muda</p></div>
 <div class="box"><p><strong>Painéis pressionados</strong><br>Proteção de jurado, painel novo por questão</p><p><strong>Cansaço dos eleitores</strong><br>Máx. 4 dias de votação, 5 perguntas cada</p><p><strong>Partes não testadas</strong><br>Começar pelo comprovado; avançar com provas</p></div>
 </div>
 
@@ -146,7 +146,7 @@ Governo aberto: por todos, para todos
 <div><b>1 · Transparente</b>despesa aberta, sinais de alerta, Relatório do Valor Nacional</div>
 <div><b>2 · Participativo</b>orçamentos participativos, assembleias de cidadãos</div>
 <div><b>3 · Baseado em propostas</b>Fichas de Proposta, custos independentes, histórico de previsões</div>
-<div><b>4 · Orientado pelas necessidades</b>votos vinculativos sobre planos, com parlamento · <em>a testar</em></div>
+<div><b>4 · Orientado pelas necessidades</b>votos vinculativos sobre grandes projetos novos, com parlamento · <em>a testar</em></div>
 <div><b>5 · Liderado pelos cidadãos</b>mais decisões diretas dos cidadãos · <em>a testar</em></div>
 </div>
 <p class="small" style="margin-top:20px">Níveis 1–3 já podem começar. Nível 4 só após o Nível 3 dar provas. Tudo é reversível, menos os direitos básicos.</p>

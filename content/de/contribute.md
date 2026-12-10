@@ -35,6 +35,8 @@ Teilen Sie das [Manifest](manifesto.html) mit einem Menschen, dem sein Land am H
 
 Vorreiter sind Gemeinden, Regionen, öffentliche Stellen und die Amtsträgerinnen und Amtsträger, die sie leiten, gleich welcher politischen Richtung, die **einen Baustein von Common Mandate in der Praxis testen** und die Ergebnisse veröffentlichen.
 
+**Empfohlener erster Praxistest:** eine Gemeinde mit etwa 15.000–20.000 Stimmberechtigten, die vor einem echten Haushaltsproblem steht. Berufen Sie ein ausgelostes Bürgerpanel ein, das den gesamten Haushalt prüft, erstellen Sie Vorschlagskarten für die Optionen, und lassen Sie die Einwohnerinnen und Einwohner über ein oder zwei bedeutende Investitionsprojekte abstimmen. Was funktioniert, erfahren Sie nur, wenn Sie es ausprobieren, und ein echtes Problem gibt allen einen Grund mitzumachen.
+
 Gute erste Pilotprojekte, für die keine Verfassungsänderung nötig ist:
 
 | Pilotprojekt | Was Sie tun | Reifestufe |
@@ -44,6 +46,7 @@ Gute erste Pilotprojekte, für die keine Verfassungsänderung nötig ist:
 | Vermögensregel | Sich verpflichten, dass kein öffentliches Vermögen über einem festgelegten Wert ohne zwei unabhängige Bewertungen, mindestens drei Bieter und einen veröffentlichten Vertrag verkauft oder verpachtet wird | 1 |
 | Bürgerhaushalt | Die Einwohnerinnen und Einwohner entscheiden lassen, wofür 5–10 % des kommunalen Investitionshaushalts ausgegeben werden | 2 |
 | Bürgerrat | Zufällig ausgeloste, bezahlte Einwohnerinnen und Einwohner zu einer schwierigen lokalen Frage zusammenrufen und sich verpflichten, öffentlich darauf zu antworten | 2 |
+| Bürgerpanel zum Haushalt | Zufällig ausgeloste, bezahlte Einwohnerinnen und Einwohner den gesamten Gemeindehaushalt prüfen lassen und jede Empfehlung öffentlich beantworten | 2–3 |
 | Vorschlagskarten | Für wichtige Ratsentscheidungen die Vorschlagskarte mit 12 Feldern verlangen, mit einer unabhängigen Kostenschätzung | 3 |
 
 Kleine Gemeinden (zum Beispiel unter 10.000 Einwohnerinnen und Einwohnern) können eine einfachere Form nutzen: eine Vorschlagskarte mit veröffentlichter Kostenschätzung, über die eine öffentliche Gemeindeversammlung entscheidet, ohne Bürgerräte oder Prüfgremien.

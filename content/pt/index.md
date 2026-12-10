@@ -77,7 +77,7 @@ machine: true
 <div class="card"><div class="num">1</div><h3>Transparente</h3><p>Despesa aberta, vigilância de sinais de alerta, uma lista pública dos bens públicos.</p></div>
 <div class="card"><div class="num">2</div><h3>Participativo</h3><p>Orçamentos participativos e assembleias de cidadãos.</p></div>
 <div class="card"><div class="num">3</div><h3>Baseado em propostas</h3><p>Fichas de Proposta, cálculo independente de custos, histórico de previsões.</p></div>
-<div class="card"><div class="num">4</div><h3>Orientado pelas necessidades <span class="flag">Ainda não testado</span></h3><p>Votações vinculativas sobre planos, ao lado de um parlamento. Só quando o Nível 3 tiver dado provas.</p></div>
+<div class="card"><div class="num">4</div><h3>Orientado pelas necessidades <span class="flag">Ainda não testado</span></h3><p>Votações vinculativas sobre grandes projetos novos, ao lado de um parlamento. Só quando o Nível 3 tiver dado provas.</p></div>
 <div class="card"><div class="num">5</div><h3>Liderado pelos cidadãos <span class="flag">Ainda não testado</span></h3><p>Mais decisões tomadas diretamente pelos cidadãos, se o Nível 4 funcionar.</p></div>
 </div>
 </section>

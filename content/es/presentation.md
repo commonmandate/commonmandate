@@ -62,13 +62,13 @@ Gobernanza abierta: de todos, para todos
 
 <div class="pc">
 <div><b>Qué</b><span>Urgencias: espera de 6 h a menos de 2</span></div>
-<div><b>Cómo</b><span>Opción C: 40 consultorios de familia de tarde y fin de semana</span></div>
-<div><b>Costo</b><span>30 M inicial + 10 M al año + 15 % de reserva</span></div>
-<div><b>Quién paga</b><span>Fondos viales; luego unos 8/año por adulto</span></div>
+<div><b>Cómo</b><span>Opción B: nuevo centro de atención urgente, día y noche</span></div>
+<div><b>Costo</b><span>60 M obra + 15 % reserva; gasto 9 M/año</span></div>
+<div><b>Por persona</b><span>Unos 120 una vez; luego 18/año</span></div>
+<div><b>Quién paga</b><span>Préstamo regional a 20 años; gasto: presupuesto de salud</span></div>
 <div><b>Sin actuar</b><span>Espera de unas 8 h. No actuar también cuesta.</span></div>
-<div><b>Riesgos</b><span>Difícil contratar médicos. Plan B: mejor paga de tarde.</span></div>
-<div><b>Quién mide</b><span>Estadística regional, cada mes</span></div>
-<div><b>Intereses</b><span>La redactó una asociación médica</span></div>
+<div><b>Riesgos</b><span>Retrasos, contratación. Plan B: abrir en dos fases.</span></div>
+<div><b>Intereses</b><span>La propone la junta del hospital; sin licitadores</span></div>
 </div>
 
 ---
@@ -135,7 +135,7 @@ Gobernanza abierta: de todos, para todos
 ## Qué podría fallar, y nuestras respuestas
 
 <div class="cols">
-<div class="box"><p><strong>Poder a quien nombra</strong><br>Varios nombradores, mandato fijo</p><p><strong>Cuentas sin cuadrar</strong><br>Tope anual; costo y fondos en una pregunta</p><p><strong>Captura por baja participación</strong><br>Apoyo suficiente del censo o nada cambia</p></div>
+<div class="box"><p><strong>Poder a quien nombra</strong><br>Varios nombradores, mandato fijo</p><p><strong>Cuentas sin cuadrar</strong><br>Panel ciudadano revisa todo el presupuesto; tope anual</p><p><strong>Captura por baja participación</strong><br>Apoyo suficiente del censo o nada cambia</p></div>
 <div class="box"><p><strong>Paneles presionados</strong><br>Protección de jurado, panel nuevo cada vez</p><p><strong>Cansancio</strong><br>Máx. 4 jornadas, 5 preguntas cada una</p><p><strong>Partes sin probar</strong><br>Primero lo probado; avanzar con pruebas</p></div>
 </div>
 
@@ -146,7 +146,7 @@ Gobernanza abierta: de todos, para todos
 <div><b>1 · Transparente</b>gasto abierto, alertas, Informe Nacional del Patrimonio</div>
 <div><b>2 · Participativo</b>presupuestos y asambleas ciudadanas</div>
 <div><b>3 · Basado en propuestas</b>Fichas de Propuesta, costeo independiente, previsiones</div>
-<div><b>4 · Guiado por las necesidades</b>votos vinculantes, junto al parlamento · <em>por probar</em></div>
+<div><b>4 · Guiado por las necesidades</b>votos vinculantes en grandes obras, con parlamento · <em>por probar</em></div>
 <div><b>5 · Liderado por la ciudadanía</b>más decisión directa · <em>por probar</em></div>
 </div>
 <p class="small" style="margin-top:20px">Niveles 1–3: ya. Nivel 4: solo si el 3 funciona. Todo es reversible salvo los derechos básicos.</p>

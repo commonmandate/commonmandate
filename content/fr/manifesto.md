@@ -44,22 +44,24 @@ Imaginez un pays comme une maison commune. Aujourd’hui, nous confions les clé
 Rien n’arrive sur votre bulletin de vote sans une **Fiche de proposition**, une sorte d’étiquette nutritionnelle pour les décisions publiques. Chaque option a sa propre fiche, et l’option « garder les choses telles qu’elles sont » aussi. Voici une option tirée d’un exemple de vote (seules les rubriques principales sont présentées ; la fiche complète en compte 12) :
 
 <div class="pcard">
-<div class="pc-head">OPTION C : Réduire l’attente aux urgences grâce à un réseau de médecins de famille</div>
+<div class="pc-head">OPTION B : Construire un centre de soins non programmés dans le nord de la région</div>
 <dl>
 <dt>Quoi</dt><dd>Attente moyenne aux urgences ramenée de 6 heures à moins de 2 heures</dd>
-<dt>Comment</dt><dd>40 cabinets de médecins de famille ouverts le soir et le week-end, pour que les personnes ayant des problèmes non urgents n’aient pas besoin d’aller aux urgences</dd>
-<dt>Coût</dt><dd>30 millions pour la mise en place, puis 10 millions par an, plus une réserve de 15 %, car les projets similaires menés ailleurs coûtent généralement plus que prévu</dd>
-<dt>Financé par</dt><dd>Mise en place : transfert depuis le budget régional d’entretien des routes, sur deux ans. Fonctionnement : une contribution régionale d’environ 8 par an et par adulte.</dd>
-<dt>Pourquoi maintenant</dt><dd>Le personnel des urgences part au rythme de 8 % par an. Chaque année d’attente rend la solution plus coûteuse.</dd>
-<dt>Quand</dt><dd>Premiers cabinets ouverts d’ici 12 mois ; résultats complets d’ici 3 ans</dd>
+<dt>Comment</dt><dd>Un nouveau centre de soins non programmés, ouvert jour et nuit, pour les blessures et les maladies qui ne mettent pas la vie en danger, construit sur un terrain qui appartient déjà à la région</dd>
+<dt>Coût</dt><dd>60 millions pour la construction, plus une réserve de 15 %, car les bâtiments similaires coûtent généralement plus que prévu. Puis 9 millions par an pour le fonctionnement. Pour une région de 500 000 habitants : environ 120 par personne une seule fois, puis 18 par an.</dd>
+<dt>Financé par</dt><dd>Construction : un emprunt régional sur 20 ans, remboursé à hauteur d’environ 7 par personne et par an. Fonctionnement : montant réservé dans le budget régional de la santé, dans le respect du plafond de dépenses de cette année.</dd>
+<dt>Pourquoi maintenant</dt><dd>Le service des urgences fonctionne bien au-delà de sa capacité et son personnel part au rythme de 8 % par an. Chaque année d’attente rend la solution plus coûteuse.</dd>
+<dt>Quand</dt><dd>Début des travaux l’an prochain ; ouverture du centre d’ici 3 ans</dd>
 <dt>Si on ne fait rien</dt><dd>L’attente monte à environ 8 heures d’ici 3 ans. Ne rien faire coûte aussi de l’argent.</dd>
-<dt>Risques</dt><dd>Les cabinets pourraient avoir du mal à recruter des médecins. Signal d’alerte : des postes toujours vacants après 6 mois. Solution de repli : une meilleure rémunération des gardes du soir.</dd>
+<dt>Risques</dt><dd>Retards de construction et difficultés de recrutement. Signal d’alerte : pas de permis de construire dans les 6 mois, ou des postes toujours vacants 3 mois avant l’ouverture. Solution de repli : une ouverture en deux phases.</dd>
 <dt>Mesuré par</dt><dd>L’office régional de la statistique, publication mensuelle</dd>
-<dt>Intérêts</dt><dd>Rédigé par une association de médecins, dont les membres pourraient travailler dans ces cabinets</dd>
+<dt>Intérêts</dt><dd>Proposé par le conseil d’administration de l’hôpital régional. Aucune entreprise susceptible de répondre à l’appel d’offres pour la construction n’a participé à sa rédaction.</dd>
 </dl>
 </div>
 
-<p class="small">Sur le même bulletin : l’option A (deux nouveaux services d’urgences), l’option B (de meilleurs salaires pour pourvoir 300 postes vacants), et garder les choses telles qu’elles sont. Chacune a sa propre fiche.</p>
+<p class="small">Sur le même bulletin : l’option A (agrandir le service d’urgences existant) et garder les choses telles qu’elles sont. Chacune a sa propre fiche.</p>
+
+**Pourquoi voter sur un bâtiment, et pas sur tout le budget ?** Les votes fonctionnent le mieux pour les grands projets nouveaux dont le prix par personne est clair. Gérer un budget exige une vue d’ensemble : une série d’échanges séparés, du type « plus de médecins, financés par moins d’entretien des routes », peut creuser des trous que personne n’avait voulus. C’est pourquoi, chaque année, une assemblée citoyenne tirée au sort examine en profondeur **l’ensemble du budget**, et le conseil élu doit répondre publiquement à chacune de ses recommandations.
 
 Les lignes **pourquoi maintenant** et **quand** sont là pour que les décisions difficiles puissent être expliquées honnêtement, et pour que les slogans ne puissent pas remplacer les plans. Chaque prévision inscrite sur une fiche est enregistrée, puis comparée à ce qui s’est réellement passé, à la vue de tous.
 
@@ -103,7 +105,7 @@ Une courte liste de droits fondamentaux, comme l’égalité, la liberté d’ex
 
 ## Ce que cela vous demande
 
-- **Quelques jours de vote par an**, jamais plus de quatre, avec cinq questions au maximum à chaque fois. Les citoyens décident donc directement d’une vingtaine de grandes questions par an au plus ; les représentants élus s’occupent du reste, dans le cadre de ces décisions.
+- **Quelques jours de vote par an**, jamais plus de quatre, avec cinq questions au maximum à chaque fois. Les citoyens décident donc directement de quelques grands projets par an ; des assemblées tirées au sort étudient le budget et les questions les plus difficiles ; les représentants élus s’occupent du reste, en toute transparence.
 - **Lire les fiches et les résumés** des questions qui vous intéressent.
 - **Peut-être être tiré au sort** pour une assemblée citoyenne : quelques jours de service public rémunéré, comme pour un jury, avec votre emploi protégé.
 
@@ -112,10 +114,10 @@ Une courte liste de droits fondamentaux, comme l’égalité, la liberté d’ex
 Nous préférons le dire nous-mêmes plutôt que de laisser les critiques le découvrir :
 
 - **Le pouvoir pourrait passer à ceux qui nomment les nouvelles instances.** C’est pourquoi aucune fonction importante n’est nommée par une seule autorité, et chaque fonction a un mandat de durée fixe et peut être révoquée en cas de faute.
-- **Les votes pourraient aboutir à un budget que personne ne peut payer.** C’est pourquoi chaque année commence par un plafond de dépenses, et une dépense et son financement sont toujours décidés dans une seule et même question.
+- **Les votes pourraient aboutir à un budget que personne ne peut payer.** C’est pourquoi, chaque année, une assemblée citoyenne examine d’abord l’ensemble du budget, un plafond de dépenses est fixé, et une dépense et son financement sont toujours décidés dans une seule et même question.
 - **De petits groupes organisés pourraient l’emporter grâce à une faible participation.** C’est pourquoi un changement doit obtenir un soutien suffisant parmi l’ensemble des électeurs inscrits, et pas seulement parmi ceux qui se sont déplacés. Sinon, rien ne change. Un bien public ne peut pas être vendu de cette façon.
 - **Les assemblées tirées au sort pourraient subir des pressions ou être corrompues.** C’est pourquoi leurs membres sont protégés comme des jurés, changent à chaque question et ne peuvent pas empêcher une option d’arriver au vote.
-- **Les gens pourraient tout simplement se lasser de voter.** C’est pourquoi le nombre de jours de vote et de questions est plafonné.
+- **Les gens pourraient tout simplement se lasser de voter, ou voter sans avoir lu.** C’est pourquoi le nombre de jours de vote et de questions est plafonné, et les votes généraux sont réservés aux grands projets concrets, faciles à saisir. Les arbitrages plus difficiles sont confiés à des assemblées tirées au sort, dont les membres ont le temps de les étudier.
 
 Certaines parties de Common Mandate n’ont jamais été essayées nulle part. C’est pourquoi on commence par celles qui l’ont été, et on n’avance que lorsque les faits montrent qu’il le faut.
 

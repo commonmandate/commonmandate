@@ -35,6 +35,8 @@ Comparte el [manifiesto](manifesto.html) con una persona a la que le importe su 
 
 Los pioneros son municipios, regiones, organismos públicos y los cargos que los dirigen, de cualquier familia política, que **prueban una pieza de Common Mandate en el mundo real** y publican los resultados.
 
+**Primera prueba real recomendada:** un municipio de unos 15.000–20.000 electores que afronte un problema presupuestario real. Convoca un panel ciudadano elegido por sorteo para que revise todo el presupuesto, redacta Fichas de Propuesta para las opciones y deja que los vecinos voten sobre uno o dos proyectos de inversión importantes. Solo se aprende qué funciona poniéndolo en práctica, y un problema real da a todos un motivo para participar.
+
 Buenas primeras experiencias piloto, que no requieren ningún cambio constitucional:
 
 | Piloto | Qué haces | Nivel de madurez |
@@ -44,6 +46,7 @@ Buenas primeras experiencias piloto, que no requieren ningún cambio constitucio
 | Regla de los bienes | Comprometerse a que ningún bien público por encima de un valor fijado se venda ni se alquile sin dos tasaciones independientes, al menos tres ofertantes y un contrato publicado | 1 |
 | Presupuesto participativo | Dejar que los vecinos decidan cómo se gasta entre el 5 y el 10 % del presupuesto local de inversión | 2 |
 | Asamblea ciudadana | Convocar a vecinos elegidos por sorteo y remunerados sobre una cuestión local difícil, y comprometerse a responder públicamente | 2 |
+| Panel ciudadano del presupuesto | Pedir a vecinos elegidos por sorteo y remunerados que revisen todo el presupuesto municipal, y responder públicamente a cada recomendación | 2–3 |
 | Fichas de Propuesta | Exigir la Ficha de Propuesta de 12 campos para las grandes decisiones municipales, con un cálculo independiente del costo | 3 |
 
 Los municipios pequeños (por ejemplo, de menos de 10.000 habitantes) pueden usar una forma más ligera: una Ficha de Propuesta con un cálculo de costo publicado, decidida en una reunión vecinal abierta, sin asambleas ciudadanas ni paneles de revisión.

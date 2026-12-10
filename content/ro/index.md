@@ -77,7 +77,7 @@ machine: true
 <div class="card"><div class="num">1</div><h3>Transparent</h3><p>Cheltuieli publice deschise, urmărirea semnalelor de alarmă, o listă publică a bunurilor publice.</p></div>
 <div class="card"><div class="num">2</div><h3>Participativ</h3><p>Bugete cetățenești și adunări cetățenești.</p></div>
 <div class="card"><div class="num">3</div><h3>Bazat pe propuneri</h3><p>Fișe ale propunerilor, calculul independent al costurilor, evidența previziunilor.</p></div>
-<div class="card"><div class="num">4</div><h3>Pornind de la nevoi <span class="flag">De testat</span></h3><p>Voturi obligatorii asupra planurilor, alături de parlament. Doar după ce Nivelul 3 și-a dovedit valoarea.</p></div>
+<div class="card"><div class="num">4</div><h3>Pornind de la nevoi <span class="flag">De testat</span></h3><p>Voturi obligatorii asupra marilor proiecte noi, alături de parlament. Doar după ce Nivelul 3 și-a dovedit valoarea.</p></div>
 <div class="card"><div class="num">5</div><h3>Condus de cetățeni <span class="flag">De testat</span></h3><p>Mai multe decizii luate direct de cetățeni, dacă Nivelul 4 funcționează.</p></div>
 </div>
 </section>

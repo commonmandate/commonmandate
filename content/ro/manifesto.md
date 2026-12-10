@@ -44,22 +44,24 @@ Gândește-te la o țară ca la o casă comună. Astăzi predăm cheile la fieca
 Nimic nu ajunge pe buletinul tău de vot fără o **fișă a propunerii**, ca eticheta cu valori nutriționale de pe alimente, dar pentru deciziile publice. Fiecare variantă are propria fișă, la fel și varianta „lăsăm lucrurile așa cum sunt”. Iată o variantă dintr-un vot dat ca exemplu (sunt afișate câmpurile principale; fișa completă are 12):
 
 <div class="pcard">
-<div class="pc-head">VARIANTA C: Mai puțin timp de așteptare la urgențe, printr-o rețea de medici de familie</div>
+<div class="pc-head">VARIANTA B: Un centru nou de îngrijiri urgente în nordul regiunii</div>
 <dl>
 <dt>Ce</dt><dd>Timpul mediu de așteptare la urgențe scade de la 6 ore la sub 2 ore</dd>
-<dt>Cum</dt><dd>40 de cabinete de medicină de familie deschise seara și în weekend, ca oamenii cu probleme care nu sunt urgente să nu mai aibă nevoie de camera de gardă</dd>
-<dt>Cost</dt><dd>30 de milioane pentru înființare, apoi 10 milioane pe an, plus o rezervă de 15%, pentru că proiectele asemănătoare din alte locuri costă de obicei mai mult decât s-a planificat</dd>
-<dt>Cine plătește</dt><dd>Înființarea: bani mutați din bugetul regional pentru repararea drumurilor, pe parcursul a doi ani. Costurile de funcționare: o taxă regională de aproximativ 8 pe an pentru fiecare adult.</dd>
-<dt>De ce acum</dt><dd>Personalul de la urgențe pleacă într-un ritm de 8% pe an. Fiecare an de așteptare face soluția mai scumpă.</dd>
-<dt>Când</dt><dd>Primele cabinete se deschid în 12 luni; rezultatele complete, în 3 ani</dd>
+<dt>Cum</dt><dd>Un centru nou de îngrijiri urgente, deschis zi și noapte, pentru răni și boli care nu pun viața în pericol, construit pe un teren pe care regiunea îl deține deja</dd>
+<dt>Cost</dt><dd>60 de milioane pentru construcție, plus o rezervă de 15%, pentru că clădirile asemănătoare costă de obicei mai mult decât s-a planificat. Apoi 9 milioane pe an pentru funcționare. Pentru o regiune de 500.000 de locuitori: aproximativ 120 pe persoană o singură dată, apoi 18 pe an.</dd>
+<dt>Cine plătește</dt><dd>Construcția: un împrumut regional pe 20 de ani, rambursat cu aproximativ 7 pe persoană pe an. Costurile de funcționare: rezervate în bugetul regional de sănătate, în limita de cheltuieli a acestui an.</dd>
+<dt>De ce acum</dt><dd>Secția de primiri urgențe funcționează mult peste capacitate, iar personalul ei pleacă într-un ritm de 8% pe an. Fiecare an de așteptare face soluția mai scumpă.</dd>
+<dt>Când</dt><dd>Construcția începe anul viitor; centrul se deschide în cel mult 3 ani</dd>
 <dt>Dacă nu facem nimic</dt><dd>Așteptarea crește la circa 8 ore în 3 ani. Și să nu faci nimic costă bani.</dd>
-<dt>Riscuri</dt><dd>Cabinetele s-ar putea să găsească greu medici. Semnal de avertizare: posturi încă neocupate după 6 luni. Soluție de rezervă: salarii mai mari pentru turele de seară.</dd>
+<dt>Riscuri</dt><dd>Întârzieri la construcție și angajarea personalului. Semnal de avertizare: nicio autorizație de construire în 6 luni sau posturi încă neocupate cu 3 luni înainte de deschidere. Soluție de rezervă: deschiderea în două etape.</dd>
 <dt>Cine măsoară</dt><dd>Biroul regional de statistică, cu date publicate lunar</dd>
-<dt>Interese</dt><dd>Scrisă de o asociație a medicilor, ai cărei membri ar putea lucra în aceste cabinete</dd>
+<dt>Interese</dt><dd>Propusă de consiliul de administrație al spitalului regional. Nicio firmă care ar putea licita pentru construcție nu a participat la redactarea ei.</dd>
 </dl>
 </div>
 
-<p class="small">Pe același buletin de vot: Varianta A (două unități noi de primiri urgențe), Varianta B (salarii mai mari pentru a ocupa 300 de posturi libere) și varianta de a lăsa lucrurile așa cum sunt. Fiecare are propria fișă.</p>
+<p class="small">Pe același buletin de vot: Varianta A (extinderea actualei secții de primiri urgențe) și varianta de a lăsa lucrurile așa cum sunt. Fiecare are propria fișă.</p>
+
+**De ce un vot pe o clădire, și nu pe întregul buget?** Voturile funcționează cel mai bine pentru proiecte mari și noi, cu un preț clar pe persoană. Gestionarea unui buget cere o privire de ansamblu: o serie de schimburi separate, precum „mai mulți medici, plătiți din mai puține reparații de drumuri”, pot deschide găuri pe care nu le-a vrut nimeni. De aceea, în fiecare an, o adunare cetățenească trasă la sorți analizează în profunzime **întregul buget**, iar consiliul ales trebuie să răspundă public la fiecare dintre recomandările ei.
 
 Rândurile **de ce acum** și **când** există pentru ca deciziile grele să poată fi explicate cinstit și pentru ca sloganurile să nu poată lua locul planurilor. Fiecare previziune de pe o fișă este consemnată și comparată ulterior cu ce s-a întâmplat de fapt, la vederea tuturor.
 
@@ -103,7 +105,7 @@ O listă scurtă de drepturi fundamentale, precum egalitatea, libertatea de expr
 
 ## Ce îți cere
 
-- **Câteva zile de vot pe an**, niciodată mai mult de patru, cu cel mult cinci întrebări de fiecare dată. Asta înseamnă că cetățenii decid direct până la aproximativ douăzeci de întrebări importante pe an; aleșii se ocupă de rest, în cadrul acestor decizii.
+- **Câteva zile de vot pe an**, niciodată mai mult de patru, cu cel mult cinci întrebări de fiecare dată. Asta înseamnă că cetățenii decid direct câteva proiecte mari pe an; adunări cetățenești trase la sorți studiază bugetul și cele mai grele întrebări; aleșii se ocupă de rest, la vedere.
 - **Să citești fișele și rezumatele** pentru întrebările care te interesează.
 - **Să fii, poate, tras la sorți** pentru o adunare cetățenească: câteva zile de serviciu public plătit, ca un jurat, cu locul de muncă protejat.
 
@@ -112,10 +114,10 @@ O listă scurtă de drepturi fundamentale, precum egalitatea, libertatea de expr
 Preferăm să spunem asta noi înșine decât să o descopere criticii:
 
 - **Puterea s-ar putea muta la cei care numesc noile instituții.** De aceea nicio funcție importantă nu e numită de o singură persoană sau instituție, iar fiecare funcție are mandat fix și poate fi revocată pentru abateri.
-- **Voturile ar putea duce la un buget pe care nimeni nu-l poate plăti.** De aceea fiecare an începe cu o limită de cheltuieli, iar cheltuiala și finanțarea ei sunt decise mereu ca o singură întrebare.
+- **Voturile ar putea duce la un buget pe care nimeni nu-l poate plăti.** De aceea, în fiecare an, o adunare cetățenească analizează mai întâi întregul buget, există o limită de cheltuieli, iar cheltuiala și finanțarea ei sunt decise mereu ca o singură întrebare.
 - **Grupuri mici și organizate ar putea câștiga când prezența la vot e scăzută.** De aceea o schimbare are nevoie de suficient sprijin din partea tuturor alegătorilor înscriși, nu doar a celor care au venit la vot. Dacă nu îl obține, nimic nu se schimbă. Un bun public nu poate fi vândut în acest fel.
 - **Adunările cetățenești trase la sorți ar putea fi presate sau mituite.** De aceea membrii lor sunt protejați ca jurații, se schimbă la fiecare întrebare și nu pot împiedica nicio variantă să ajungă pe buletinul de vot.
-- **Oamenii s-ar putea pur și simplu sătura să voteze.** De aceea numărul zilelor de vot și al întrebărilor este plafonat.
+- **Oamenii s-ar putea pur și simplu sătura să voteze sau ar putea vota fără să citească.** De aceea numărul zilelor de vot și al întrebărilor este plafonat, iar voturile generale sunt păstrate pentru proiecte mari și concrete, ușor de înțeles. Compromisurile mai grele ajung la adunări cetățenești trase la sorți, ai căror membri au timp să le studieze.
 
 Unele părți din Common Mandate nu au fost încercate nicăieri până acum. De aceea se începe cu părțile care au fost încercate și se merge mai departe doar atunci când dovezile o justifică.
 

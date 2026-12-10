@@ -77,7 +77,7 @@ machine: true
 <div class="card"><div class="num">1</div><h3>Transparent</h3><p>Offene Ausgaben, Überwachung von Warnsignalen, eine öffentliche Liste des öffentlichen Eigentums.</p></div>
 <div class="card"><div class="num">2</div><h3>Beteiligend</h3><p>Bürgerhaushalte und Bürgerräte.</p></div>
 <div class="card"><div class="num">3</div><h3>Vorschlagsbasiert</h3><p>Vorschlagskarten, unabhängige Kostenschätzung, Aufzeichnung der Prognosen.</p></div>
-<div class="card"><div class="num">4</div><h3>Bedarfsorientiert <span class="flag">Noch zu erproben</span></h3><p>Verbindliche Abstimmungen über Pläne, neben einem Parlament. Erst wenn sich Stufe 3 bewährt hat.</p></div>
+<div class="card"><div class="num">4</div><h3>Bedarfsorientiert <span class="flag">Noch zu erproben</span></h3><p>Verbindliche Abstimmungen über große neue Projekte, neben einem Parlament. Erst wenn sich Stufe 3 bewährt hat.</p></div>
 <div class="card"><div class="num">5</div><h3>Von Bürgern getragen <span class="flag">Noch zu erproben</span></h3><p>Mehr Entscheidungen direkt durch die Bürgerinnen und Bürger, wenn Stufe 4 funktioniert.</p></div>
 </div>
 </section>

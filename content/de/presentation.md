@@ -62,13 +62,13 @@ Offenes Regieren: von allen, für alle
 
 <div class="pc">
 <div><b>Was</b><span>Wartezeit in der Notaufnahme von 6 auf unter 2 Stunden</span></div>
-<div><b>Wie</b><span>Option C: 40 Hausarztpraxen, abends und am Wochenende</span></div>
-<div><b>Kosten</b><span>30 Mio. Aufbau + 10 Mio. pro Jahr, plus 15 % Reserve</span></div>
-<div><b>Bezahlt durch</b><span>Straßenbudget, dann Abgabe von ca. 8 pro Jahr je erwachsene Person</span></div>
+<div><b>Wie</b><span>Option B: neues Notfallzentrum, Tag und Nacht offen</span></div>
+<div><b>Kosten</b><span>60 Mio. Bau + 15 % Reserve; 9 Mio. jährlich</span></div>
+<div><b>Pro Kopf</b><span>Ca. 120 einmalig, dann 18/Jahr</span></div>
+<div><b>Bezahlt durch</b><span>20-jähriger Regionalkredit; Betrieb im Gesundheitsbudget</span></div>
 <div><b>Nichtstun</b><span>Wartezeit steigt auf ca. 8 Stunden. Auch Nichtstun kostet.</span></div>
-<div><b>Risiken</b><span>Ärztemangel. Ausweichlösung: bessere Bezahlung abends.</span></div>
-<div><b>Gemessen von</b><span>Regionales Statistikamt, monatlich</span></div>
-<div><b>Interessen</b><span>Verfasst von einem Ärzteverband</span></div>
+<div><b>Risiken</b><span>Bauverzug, Personal. Notfalls: Eröffnung in 2 Phasen.</span></div>
+<div><b>Interessen</b><span>Vom Krankenhausvorstand; keine Bietenden beteiligt</span></div>
 </div>
 
 ---
@@ -135,7 +135,7 @@ Offenes Regieren: von allen, für alle
 ## Was schiefgehen könnte, und unsere Antworten
 
 <div class="cols">
-<div class="box"><p><strong>Macht wandert zu Ernennenden</strong><br>Mehrere ernennende Stellen, feste Amtszeiten</p><p><strong>Haushalte gehen nicht auf</strong><br>Jährliche Grenze; Kosten und Finanzierung in einer Frage</p><p><strong>Vereinnahmung bei geringer Beteiligung</strong><br>Genug Zuspruch aller Stimmberechtigten, sonst keine Änderung</p></div>
+<div class="box"><p><strong>Macht wandert zu Ernennenden</strong><br>Mehrere ernennende Stellen, feste Amtszeiten</p><p><strong>Haushalte gehen nicht auf</strong><br>Bürgerrat prüft den ganzen Haushalt; jährliche Grenze</p><p><strong>Vereinnahmung bei geringer Beteiligung</strong><br>Genug Zuspruch aller Stimmberechtigten, sonst keine Änderung</p></div>
 <div class="box"><p><strong>Druck auf Bürgerräte</strong><br>Schutz wie für Geschworene, jedes Mal neu ausgelost</p><p><strong>Abstimmungsmüdigkeit</strong><br>Max. 4 Abstimmungstage, je 5 Fragen</p><p><strong>Unerprobte Teile</strong><br>Mit Bewährtem beginnen; weiter nur mit Belegen</p></div>
 </div>
 
@@ -146,7 +146,7 @@ Offenes Regieren: von allen, für alle
 <div><b>1 · Transparent</b>offene Ausgaben, Warnsignale, Nationaler Vermögensbericht</div>
 <div><b>2 · Beteiligend</b>Bürgerhaushalte, Bürgerräte</div>
 <div><b>3 · Vorschlagsbasiert</b>Vorschlagskarten, unabhängige Kostenschätzung, Prognosen festhalten</div>
-<div><b>4 · Bedarfsorientiert</b>verbindliche Abstimmungen über Pläne, neben einem Parlament · <em>noch zu erproben</em></div>
+<div><b>4 · Bedarfsorientiert</b>verbindliche Abstimmungen über große neue Projekte, neben einem Parlament · <em>noch zu erproben</em></div>
 <div><b>5 · Von Bürgern getragen</b>mehr direkt von Bürgern entschieden · <em>noch zu erproben</em></div>
 </div>
 <p class="small" style="margin-top:20px">Stufen 1–3 können jetzt beginnen. Stufe 4 erst, wenn sich Stufe 3 bewährt hat. Jeder Schritt ist umkehrbar; Grundrechte bleiben.</p>

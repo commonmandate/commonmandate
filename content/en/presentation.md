@@ -61,13 +61,13 @@ Open Governance: by all, for all
 
 <div class="pc">
 <div><b>What</b><span>ER waits from 6 hours to under 2</span></div>
-<div><b>How</b><span>Option C: 40 evening and weekend family-doctor clinics</span></div>
-<div><b>Cost</b><span>30M set-up + 10M a year, plus a 15% reserve</span></div>
-<div><b>Paid by</b><span>Road-repair budget, then a fee of about 8 a year per adult</span></div>
+<div><b>How</b><span>Option B: a new urgent-care centre, open day and night</span></div>
+<div><b>Cost</b><span>60M to build + 15% reserve; 9M a year to run</span></div>
+<div><b>Per person</b><span>About 120 once, then 18 a year</span></div>
+<div><b>Paid by</b><span>20-year regional loan; running costs in the health budget</span></div>
 <div><b>Do nothing</b><span>Waits rise to about 8 hours. Inaction still costs.</span></div>
-<div><b>Risks</b><span>Hard to hire doctors. Fallback: better evening pay.</span></div>
-<div><b>Measured by</b><span>Regional statistics office, monthly</span></div>
-<div><b>Interests</b><span>Written by a doctors' association</span></div>
+<div><b>Risks</b><span>Building delays, hiring. Fallback: open in two phases.</span></div>
+<div><b>Interests</b><span>Proposed by the hospital board; no bidders involved</span></div>
 </div>
 
 ---
@@ -134,7 +134,7 @@ Open Governance: by all, for all
 ## What could go wrong, and our answers
 
 <div class="cols">
-<div class="box"><p><strong>Power moves to appointers</strong><br>Multiple appointers, fixed terms</p><p><strong>Budgets don't add up</strong><br>Yearly limit; cost and funding in one question</p><p><strong>Low turnout capture</strong><br>Enough support among all voters, or nothing changes</p></div>
+<div class="box"><p><strong>Power moves to appointers</strong><br>Multiple appointers, fixed terms</p><p><strong>Budgets don't add up</strong><br>Citizens' panel reviews the whole budget; yearly limit</p><p><strong>Low turnout capture</strong><br>Enough support among all voters, or nothing changes</p></div>
 <div class="box"><p><strong>Panels pressured</strong><br>Jury-style protection, new panel each time</p><p><strong>Voter fatigue</strong><br>Max 4 voting days, 5 questions each</p><p><strong>Untested parts</strong><br>Start with what's proven; evidence gates</p></div>
 </div>
 
@@ -145,7 +145,7 @@ Open Governance: by all, for all
 <div><b>1 · Transparent</b>open spending, red flags, National Value Report</div>
 <div><b>2 · Participatory</b>citizen budgets, citizens' assemblies</div>
 <div><b>3 · Proposal-based</b>Proposal Cards, independent costing, forecast records</div>
-<div><b>4 · Needs-driven</b>binding votes on plans, alongside a parliament · <em>to be tested</em></div>
+<div><b>4 · Needs-driven</b>binding votes on major new projects, alongside a parliament · <em>to be tested</em></div>
 <div><b>5 · Citizen-led</b>more decided by citizens directly · <em>to be tested</em></div>
 </div>
 <p class="small" style="margin-top:20px">Levels 1–3 can start now. Level 4 only after Level 3 proves itself. Every step can be reversed; basic rights stay.</p>

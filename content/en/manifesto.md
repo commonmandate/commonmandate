@@ -43,22 +43,24 @@ Think of a country as a shared home. Today we hand over the keys every four or f
 Nothing reaches your ballot without a **Proposal Card**, like a nutrition label for public decisions. Each option gets its own card, and so does "keep things as they are". Here is one option from an example vote (the main fields are shown; the full card has 12):
 
 <div class="pcard">
-<div class="pc-head">OPTION C: Cut emergency-room waiting times with a family-doctor network</div>
+<div class="pc-head">OPTION B: Build an urgent-care centre in the north of the region</div>
 <dl>
 <dt>What</dt><dd>Average emergency-room wait down from 6 hours to under 2 hours</dd>
-<dt>How</dt><dd>40 family-doctor clinics open evenings and weekends, so people with non-urgent problems don't need the emergency room</dd>
-<dt>Cost</dt><dd>30 million to set up, then 10 million a year, plus a 15% reserve, because similar projects elsewhere usually cost more than planned</dd>
-<dt>Paid by</dt><dd>Set-up: moved from the regional road-repair budget over two years. Running costs: a regional fee of about 8 a year per adult.</dd>
-<dt>Why now</dt><dd>Emergency staff are leaving at 8% a year. Every year we wait makes it more expensive.</dd>
-<dt>When</dt><dd>First clinics open within 12 months; full results within 3 years</dd>
+<dt>How</dt><dd>A new urgent-care centre, open day and night, for injuries and illnesses that aren't life-threatening, built on land the region already owns</dd>
+<dt>Cost</dt><dd>60 million to build, plus a 15% reserve, because similar buildings usually cost more than planned. Then 9 million a year to run. For a region of 500,000 people: about 120 per person once, then 18 a year.</dd>
+<dt>Paid by</dt><dd>Building: a 20-year regional loan, repaid at about 7 per person a year. Running costs: reserved in the regional health budget, inside this year's spending limit.</dd>
+<dt>Why now</dt><dd>The emergency department runs far above capacity and its staff are leaving at 8% a year. Every year we wait makes it more expensive.</dd>
+<dt>When</dt><dd>Building starts next year; the centre opens within 3 years</dd>
 <dt>If we do nothing</dt><dd>Waits rise to about 8 hours within 3 years. Doing nothing still costs money.</dd>
-<dt>Risks</dt><dd>Clinics may struggle to hire doctors. Early warning: posts still empty after 6 months. Fallback: higher pay for evening shifts.</dd>
+<dt>Risks</dt><dd>Building delays and hiring staff. Early warning: no building permit within 6 months, or posts still empty 3 months before opening. Fallback: open in two phases.</dd>
 <dt>Measured by</dt><dd>The regional statistics office, published monthly</dd>
-<dt>Interests</dt><dd>Written by a doctors' association, whose members could work in the clinics</dd>
+<dt>Interests</dt><dd>Proposed by the regional hospital board. No company that may bid to build it took part in writing it.</dd>
 </dl>
 </div>
 
-<p class="small">On the same ballot: Option A (two new emergency units), Option B (higher pay to fill 300 empty posts), and keeping things as they are. Each has its own card.</p>
+<p class="small">On the same ballot: Option A (enlarge the existing emergency department) and keeping things as they are. Each has its own card.</p>
+
+**Why vote on a building, and not on the whole budget?** Votes work best for big, new projects with a clear price per person. Running a budget needs an overall view: a series of separate swaps, like "more doctors, paid for by fewer road repairs", can open holes nobody intended. So each year a randomly selected citizens' panel reviews the **whole budget** in depth, and the elected council must answer each of its recommendations publicly.
 
 The **why now** and **when** lines are there so that hard decisions can be explained honestly, and so that slogans can't replace plans. Every forecast on a card is recorded and later compared with what actually happened, for everyone to see.
 
@@ -102,7 +104,7 @@ A short list of basic rights, like equality, freedom of speech and religion, a f
 
 ## What it asks of you
 
-- **A few voting days a year**, never more than four, with no more than five questions each. That means citizens decide up to about twenty big questions a year directly; elected representatives handle the rest, inside those decisions.
+- **A few voting days a year**, never more than four, with no more than five questions each. That means citizens decide a handful of big projects a year directly; randomly selected panels study the budget and the hardest questions; elected representatives handle the rest, in the open.
 - **Reading the cards and summaries** for the questions you care about.
 - **Possibly being chosen** for a citizens' panel, a few days of paid public service, like jury duty, with your job protected.
 
@@ -111,10 +113,10 @@ A short list of basic rights, like equality, freedom of speech and religion, a f
 We would rather say this ourselves than have critics discover it:
 
 - **Power could move to whoever appoints the new offices.** So no powerful office has a single appointer, and every office has fixed terms and can be removed for wrongdoing.
-- **Votes could add up to a budget nobody can pay.** So every year starts with a spending limit, and spending and its funding are always decided as one question.
+- **Votes could add up to a budget nobody can pay.** So every year a citizens' panel reviews the whole budget first, there is a spending limit, and spending and its funding are always decided as one question.
 - **Small organised groups could win on low turnout.** So a change needs enough support from all registered voters, not just from those who showed up. If it doesn't get it, nothing changes. A public asset can't be sold that way.
 - **Random panels could be pressured or bribed.** So members are protected like jurors, they change for every question, and they can't block an option from the ballot.
-- **People could simply get tired of voting.** So the number of voting days and questions is capped.
+- **People could simply get tired of voting, or vote without reading.** So the number of voting days and questions is capped, and general votes are kept for big, concrete projects that are easy to grasp. Harder trade-offs go to randomly selected panels, whose members have the time to study them.
 
 Some parts of Common Mandate have never been tried anywhere. That is why it starts with the parts that have, and only moves forward when the evidence says it should.
 

@@ -77,7 +77,7 @@ machine: true
 <div class="card"><div class="num">1</div><h3>Transparente</h3><p>Gasto abierto, vigilancia de señales de alerta y una lista pública de los bienes públicos.</p></div>
 <div class="card"><div class="num">2</div><h3>Participativo</h3><p>Presupuestos ciudadanos y asambleas ciudadanas.</p></div>
 <div class="card"><div class="num">3</div><h3>Basado en propuestas</h3><p>Fichas de Propuesta, cálculo independiente de costos y registro de previsiones.</p></div>
-<div class="card"><div class="num">4</div><h3>Guiado por las necesidades <span class="flag">Por probar</span></h3><p>Votaciones vinculantes sobre planes, junto a un parlamento. Solo después de que el Nivel 3 haya demostrado que funciona.</p></div>
+<div class="card"><div class="num">4</div><h3>Guiado por las necesidades <span class="flag">Por probar</span></h3><p>Votaciones vinculantes sobre grandes proyectos nuevos, junto a un parlamento. Solo después de que el Nivel 3 haya demostrado que funciona.</p></div>
 <div class="card"><div class="num">5</div><h3>Liderado por la ciudadanía <span class="flag">Por probar</span></h3><p>Más decisiones tomadas directamente por la ciudadanía, si el Nivel 4 funciona.</p></div>
 </div>
 </section>

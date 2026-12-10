@@ -77,7 +77,7 @@ machine: true
 <div class="card"><div class="num">1</div><h3>Transparent</h3><p>Des dépenses ouvertes, une surveillance des signaux d’alerte, une liste publique des biens publics.</p></div>
 <div class="card"><div class="num">2</div><h3>Participatif</h3><p>Budgets citoyens et assemblées citoyennes.</p></div>
 <div class="card"><div class="num">3</div><h3>Fondé sur les propositions</h3><p>Fiches de proposition, chiffrage indépendant, registre des prévisions.</p></div>
-<div class="card"><div class="num">4</div><h3>Guidé par les besoins <span class="flag">À tester</span></h3><p>Des votes contraignants sur des plans, aux côtés d’un parlement. Seulement après que le niveau 3 a fait ses preuves.</p></div>
+<div class="card"><div class="num">4</div><h3>Guidé par les besoins <span class="flag">À tester</span></h3><p>Des votes contraignants sur les grands projets nouveaux, aux côtés d’un parlement. Seulement après que le niveau 3 a fait ses preuves.</p></div>
 <div class="card"><div class="num">5</div><h3>Mené par les citoyens <span class="flag">À tester</span></h3><p>Davantage de décisions prises directement par les citoyens, si le niveau 4 fonctionne.</p></div>
 </div>
 </section>

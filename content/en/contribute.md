@@ -34,6 +34,8 @@ Share the [manifesto](manifesto.html) with one person who cares about their coun
 
 Pioneers are municipalities, regions, public bodies and the officials who lead them, of any political family, that **test a piece of Common Mandate in the real world** and publish the results.
 
+**Recommended first live trial:** a municipality of about 15,000–20,000 voters that faces a real budget problem. Convene a randomly selected citizens' panel to review the whole budget, write Proposal Cards for the options, and let residents vote on one or two significant capital projects. You only learn what works by running it, and a real problem gives everyone a reason to take part.
+
 Good first pilots, which need no constitutional change:
 
 | Pilot | What you do | Maturity level |
@@ -43,6 +45,7 @@ Good first pilots, which need no constitutional change:
 | Asset rule | Commit that no public asset above a set value is sold or leased without two independent valuations, at least three bidders and a published contract | 1 |
 | Participatory budget | Let residents decide how 5–10% of the local investment budget is spent | 2 |
 | Citizens' assembly | Convene randomly selected, paid residents on one hard local question, and commit to respond publicly | 2 |
+| Citizens' budget panel | Ask randomly selected, paid residents to review the whole municipal budget, and answer each recommendation publicly | 2–3 |
 | Proposal Cards | Require the 12-field Proposal Card for major council decisions, with an independent cost estimate | 3 |
 
 Small municipalities (for example under 10,000 residents) can use a lighter form: a Proposal Card with a published cost estimate, decided by a public town meeting, without assemblies or review panels.

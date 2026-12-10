@@ -62,13 +62,13 @@ Guvernare deschisă: de către toți, pentru toți
 
 <div class="pc">
 <div><b>Ce</b><span>Urgențe: așteptare de la 6 ore la sub 2</span></div>
-<div><b>Cum</b><span>Varianta C: 40 de cabinete de familie, seara și în weekend</span></div>
-<div><b>Cost</b><span>30 mil. inițial + 10 mil./an, plus o rezervă de 15%</span></div>
-<div><b>Finanțare</b><span>Bugetul drumurilor, apoi o taxă de circa 8/an de adult</span></div>
+<div><b>Cum</b><span>Varianta B: centru nou de îngrijiri urgente, non-stop</span></div>
+<div><b>Cost</b><span>Clădire 60 mil. + rezervă 15%; 9 mil./an</span></div>
+<div><b>Pe persoană</b><span>Circa 120 o dată, apoi 18/an</span></div>
+<div><b>Finanțare</b><span>Împrumut pe 20 de ani; funcționare din bugetul sănătății</span></div>
 <div><b>Inacțiune</b><span>Așteptarea urcă la circa 8 ore. Și asta costă.</span></div>
-<div><b>Riscuri</b><span>Medici greu de găsit. Rezervă: salarii mai bune seara.</span></div>
-<div><b>Măsurare</b><span>Biroul regional de statistică, lunar</span></div>
-<div><b>Interese</b><span>Scrisă de o asociație a medicilor</span></div>
+<div><b>Riscuri</b><span>Întârzieri, angajări. Rezervă: deschidere în 2 etape.</span></div>
+<div><b>Interese</b><span>Propusă de conducerea spitalului; fără ofertanți</span></div>
 </div>
 
 ---
@@ -135,7 +135,7 @@ Guvernare deschisă: de către toți, pentru toți
 ## Ce ar putea merge prost și ce răspundem
 
 <div class="cols">
-<div class="box"><p><strong>Puterea trece la cei ce numesc</strong><br>Mai mulți care numesc, mandate fixe</p><p><strong>Bugete fără acoperire</strong><br>Limită anuală; cost și finanțare într-o întrebare</p><p><strong>Grupuri mici, prezență mică</strong><br>Sprijin suficient din tot electoratul, altfel nimic</p></div>
+<div class="box"><p><strong>Puterea trece la cei ce numesc</strong><br>Mai mulți care numesc, mandate fixe</p><p><strong>Bugete fără acoperire</strong><br>Adunare cetățenească pentru tot bugetul; limită anuală</p><p><strong>Grupuri mici, prezență mică</strong><br>Sprijin suficient din tot electoratul, altfel nimic</p></div>
 <div class="box"><p><strong>Adunări presate</strong><br>Protecție ca la jurați, adunare nouă de fiecare dată</p><p><strong>Oboseala alegătorilor</strong><br>Max. 4 zile de vot, câte 5 întrebări</p><p><strong>Părți netestate</strong><br>Începem cu ce e dovedit; avansăm pe bază de dovezi</p></div>
 </div>
 
@@ -146,7 +146,7 @@ Guvernare deschisă: de către toți, pentru toți
 <div><b>1 · Transparent</b>cheltuieli deschise, semnale de alarmă, Raportul avuției naționale</div>
 <div><b>2 · Participativ</b>bugete și adunări cetățenești</div>
 <div><b>3 · Bazat pe propuneri</b>fișe ale propunerilor, costuri calculate independent, evidența previziunilor</div>
-<div><b>4 · Pornind de la nevoi</b>voturi obligatorii pe planuri, alături de parlament · <em>de testat</em></div>
+<div><b>4 · Pornind de la nevoi</b>voturi obligatorii pe marile proiecte noi, alături de parlament · <em>de testat</em></div>
 <div><b>5 · Condus de cetățeni</b>mai mult decis direct de cetățeni · <em>de testat</em></div>
 </div>
 <p class="small" style="margin-top:20px">Nivelurile 1–3 pot începe acum. Nivelul 4, doar după ce 3 își dovedește valoarea. Orice pas e reversibil; drepturile de bază rămân.</p>

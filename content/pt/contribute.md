@@ -35,6 +35,8 @@ Envie o [manifesto](manifesto.html) a uma pessoa que se preocupe com o seu país
 
 Os pioneiros são municípios, regiões, entidades públicas e os responsáveis que os dirigem, de qualquer família política, que **testam uma peça do Common Mandate no mundo real** e publicam os resultados.
 
+**Primeiro ensaio real recomendado:** um município com cerca de 15 000–20 000 eleitores que enfrente um problema real de orçamento. Reunir um painel de cidadãos sorteados para analisar todo o orçamento, redigir Fichas de Proposta para as opções e deixar os moradores votar um ou dois projetos de investimento significativos. Só se aprende o que funciona pondo-o em prática, e um problema real dá a todos uma razão para participar.
+
 Bons primeiros projetos-piloto, que não exigem nenhuma alteração da Constituição:
 
 | Projeto-piloto | O que fazer | Nível de maturidade |
@@ -44,6 +46,7 @@ Bons primeiros projetos-piloto, que não exigem nenhuma alteração da Constitui
 | Regra dos bens públicos | Assumir o compromisso de que nenhum bem público acima de um valor definido é vendido ou arrendado sem duas avaliações independentes, pelo menos três concorrentes e um contrato publicado | 1 |
 | Orçamento participativo | Deixar os moradores decidir como se gastam 5–10% do orçamento local de investimento | 2 |
 | Assembleia de cidadãos | Reunir moradores sorteados e pagos em torno de uma questão local difícil, com o compromisso de responder publicamente | 2 |
+| Painel de cidadãos sobre o orçamento | Pedir a moradores sorteados e pagos que analisem todo o orçamento municipal, e responder publicamente a cada recomendação | 2–3 |
 | Fichas de Proposta | Exigir a Ficha de Proposta de 12 campos para as grandes decisões municipais, com uma estimativa de custos independente | 3 |
 
 Os municípios pequenos (por exemplo, com menos de 10 000 habitantes) podem usar uma forma mais simples: uma Ficha de Proposta com uma estimativa de custos publicada, decidida numa reunião pública de moradores, sem assembleias nem painéis de revisão.

@@ -44,22 +44,24 @@ Piensa en un país como en una casa compartida. Hoy entregamos las llaves cada c
 Nada llega a tu papeleta sin una **Ficha de Propuesta**, algo así como la etiqueta nutricional de las decisiones públicas. Cada opción tiene su propia ficha, y también la tiene "dejar las cosas como están". Esta es una de las opciones de una votación de ejemplo (se muestran los campos principales; la ficha completa tiene 12):
 
 <div class="pcard">
-<div class="pc-head">OPCIÓN C: Reducir la espera en urgencias con una red de médicos de familia</div>
+<div class="pc-head">OPCIÓN B: Construir un centro de atención urgente en el norte de la región</div>
 <dl>
 <dt>Qué</dt><dd>La espera media en urgencias baja de 6 horas a menos de 2 horas</dd>
-<dt>Cómo</dt><dd>40 consultorios de medicina familiar abiertos por las tardes y los fines de semana, para que quienes tienen problemas no urgentes no necesiten ir a urgencias</dd>
-<dt>Costo</dt><dd>30 millones para ponerlos en marcha y después 10 millones al año, más una reserva del 15 %, porque proyectos similares en otros lugares suelen costar más de lo previsto</dd>
-<dt>Quién paga</dt><dd>Puesta en marcha: se trasladan fondos del presupuesto regional de reparación de carreteras durante dos años. Gastos de funcionamiento: una tasa regional de unos 8 al año por persona adulta.</dd>
-<dt>Por qué ahora</dt><dd>El personal de urgencias se va a un ritmo del 8 % al año. Cada año que esperamos lo encarece.</dd>
-<dt>Cuándo</dt><dd>Los primeros consultorios abren en un plazo de 12 meses; resultados completos en 3 años</dd>
+<dt>Cómo</dt><dd>Un nuevo centro de atención urgente, abierto día y noche, para lesiones y enfermedades que no ponen en peligro la vida, construido en un terreno que ya es de la región</dd>
+<dt>Costo</dt><dd>60 millones para construirlo, más una reserva del 15 %, porque los edificios similares suelen costar más de lo previsto. Después, 9 millones al año para su funcionamiento. Para una región de 500.000 personas: unos 120 por persona una sola vez, y después 18 al año.</dd>
+<dt>Quién paga</dt><dd>Construcción: un préstamo regional a 20 años, que se devuelve a razón de unos 7 por persona al año. Gastos de funcionamiento: reservados en el presupuesto regional de salud, dentro del límite de gasto de este año.</dd>
+<dt>Por qué ahora</dt><dd>El servicio de urgencias funciona muy por encima de su capacidad y su personal se va a un ritmo del 8 % al año. Cada año que esperamos lo encarece.</dd>
+<dt>Cuándo</dt><dd>Las obras empiezan el año que viene; el centro abre en un plazo de 3 años</dd>
 <dt>Si no hacemos nada</dt><dd>La espera sube a unas 8 horas en 3 años. No hacer nada también cuesta dinero.</dd>
-<dt>Riesgos</dt><dd>Puede que a los consultorios les cueste contratar médicos. Alerta temprana: plazas aún vacantes al cabo de 6 meses. Plan alternativo: mejor sueldo para los turnos de tarde.</dd>
+<dt>Riesgos</dt><dd>Retrasos en las obras y contratación de personal. Alerta temprana: sin licencia de obras al cabo de 6 meses, o plazas aún vacantes 3 meses antes de la apertura. Plan alternativo: abrir en dos fases.</dd>
 <dt>Quién lo mide</dt><dd>La oficina regional de estadística, con publicación mensual</dd>
-<dt>Intereses</dt><dd>Redactada por una asociación de médicos, cuyos miembros podrían trabajar en los consultorios</dd>
+<dt>Intereses</dt><dd>Propuesta por la junta del hospital regional. Ninguna empresa que pueda licitar para construirlo participó en su redacción.</dd>
 </dl>
 </div>
 
-<p class="small">En la misma papeleta: la opción A (dos nuevas unidades de urgencias), la opción B (mejores sueldos para cubrir 300 plazas vacantes) y dejar las cosas como están. Cada una tiene su propia ficha.</p>
+<p class="small">En la misma papeleta: la opción A (ampliar el servicio de urgencias actual) y dejar las cosas como están. Cada una tiene su propia ficha.</p>
+
+**¿Por qué votar sobre un edificio y no sobre todo el presupuesto?** Las votaciones funcionan mejor para proyectos grandes y nuevos con un precio claro por persona. Gestionar un presupuesto requiere una visión de conjunto: una serie de intercambios por separado, como "más médicos, pagados con menos reparaciones de carreteras", puede abrir agujeros que nadie pretendía. Por eso cada año un panel ciudadano elegido por sorteo revisa a fondo **todo el presupuesto**, y el consejo electo debe responder públicamente a cada una de sus recomendaciones.
 
 Las líneas **por qué ahora** y **cuándo** están ahí para que las decisiones difíciles puedan explicarse con honestidad, y para que los eslóganes no puedan sustituir a los planes. Cada previsión de una ficha queda registrada y, más adelante, se compara con lo que realmente ocurrió, a la vista de todos.
 
@@ -103,7 +105,7 @@ Una lista breve de derechos básicos, como la igualdad, la libertad de expresió
 
 ## Qué te pide
 
-- **Unos pocos días de votación al año**, nunca más de cuatro, con un máximo de cinco preguntas cada uno. Eso significa que la ciudadanía decide directamente hasta unas veinte grandes cuestiones al año; los representantes electos se ocupan del resto, dentro del marco de esas decisiones.
+- **Unos pocos días de votación al año**, nunca más de cuatro, con un máximo de cinco preguntas cada uno. Eso significa que la ciudadanía decide directamente unos pocos grandes proyectos al año; paneles elegidos por sorteo estudian el presupuesto y las cuestiones más difíciles; los representantes electos se ocupan del resto, a la vista de todos.
 - **Leer las fichas y los resúmenes** de las cuestiones que te importan.
 - **Quizá ser elegido** para un panel ciudadano: unos pocos días de servicio público remunerado, como en un jurado, con tu empleo protegido.
 
@@ -112,10 +114,10 @@ Una lista breve de derechos básicos, como la igualdad, la libertad de expresió
 Preferimos decirlo nosotros antes de que lo descubran los críticos:
 
 - **El poder podría pasar a quien nombre los nuevos cargos.** Por eso ningún cargo poderoso lo nombra una sola persona o institución, y cada cargo tiene un mandato fijo y puede ser destituido por mala conducta.
-- **Las votaciones podrían sumar un presupuesto que nadie puede pagar.** Por eso cada año empieza con un límite de gasto, y el gasto y su financiación se deciden siempre en una misma pregunta.
+- **Las votaciones podrían sumar un presupuesto que nadie puede pagar.** Por eso cada año un panel ciudadano revisa primero todo el presupuesto, hay un límite de gasto, y el gasto y su financiación se deciden siempre en una misma pregunta.
 - **Pequeños grupos organizados podrían ganar cuando vota poca gente.** Por eso un cambio necesita suficiente apoyo del conjunto del electorado inscrito, no solo de quienes fueron a votar. Si no lo consigue, nada cambia. Un bien público no se puede vender de esa manera.
 - **Los paneles elegidos por sorteo podrían sufrir presiones o sobornos.** Por eso sus miembros están protegidos como los jurados, cambian en cada pregunta y no pueden impedir que una opción llegue a la papeleta.
-- **La gente podría simplemente cansarse de votar.** Por eso el número de días de votación y de preguntas tiene un tope.
+- **La gente podría simplemente cansarse de votar, o votar sin leer.** Por eso el número de días de votación y de preguntas tiene un tope, y las votaciones generales se reservan para proyectos grandes y concretos, fáciles de entender. Las disyuntivas más difíciles van a paneles elegidos por sorteo, cuyos miembros tienen tiempo para estudiarlas.
 
 Algunas partes de Common Mandate nunca se han probado en ningún lugar. Por eso empieza con las que sí se han probado, y solo avanza cuando la evidencia indica que debe hacerlo.
 

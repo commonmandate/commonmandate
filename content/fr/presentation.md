@@ -62,13 +62,13 @@ Gouvernance ouverte : par tous, pour tous
 
 <div class="pc">
 <div><b>Quoi</b><span>Attente aux urgences : de 6 h à moins de 2 h</span></div>
-<div><b>Comment</b><span>Option C : 40 cabinets de généralistes, soir et week-end</span></div>
-<div><b>Coût</b><span>30 M de lancement + 10 M/an, plus 15 % de réserve</span></div>
-<div><b>Financé par</b><span>Budget des routes, puis environ 8 par an et par adulte</span></div>
+<div><b>Comment</b><span>Option B : centre de soins non programmés 24 h/24</span></div>
+<div><b>Coût</b><span>60 M de travaux + 15 % de réserve ; 9 M/an</span></div>
+<div><b>Par personne</b><span>Env. 120 au départ, puis 18/an</span></div>
+<div><b>Financé par</b><span>Emprunt régional 20 ans ; fonctionnement : budget santé</span></div>
 <div><b>Ne rien faire</b><span>L’attente monte à environ 8 h. L’inaction coûte aussi.</span></div>
-<div><b>Risques</b><span>Médecins durs à recruter. Repli : mieux payer le soir.</span></div>
-<div><b>Mesuré par</b><span>Office régional de la statistique, mensuel</span></div>
-<div><b>Intérêts</b><span>Rédigé par une association de médecins</span></div>
+<div><b>Risques</b><span>Retards de chantier, recrutement. Repli : 2 phases.</span></div>
+<div><b>Intérêts</b><span>Proposé par l’hôpital, sans aucun soumissionnaire</span></div>
 </div>
 
 ---
@@ -135,7 +135,7 @@ Gouvernance ouverte : par tous, pour tous
 ## Ce qui pourrait mal tourner, nos réponses
 
 <div class="cols">
-<div class="box"><p><strong>Capture par les nominations</strong><br>Nominations partagées, mandats fixes</p><p><strong>Budgets intenables</strong><br>Plafond annuel ; coût et financement dans une même question</p><p><strong>Faible participation</strong><br>Assez de soutien parmi tous les inscrits, ou rien ne change</p></div>
+<div class="box"><p><strong>Capture par les nominations</strong><br>Nominations partagées, mandats fixes</p><p><strong>Budgets intenables</strong><br>Panel citoyen sur tout le budget ; plafond annuel</p><p><strong>Faible participation</strong><br>Assez de soutien parmi tous les inscrits, ou rien ne change</p></div>
 <div class="box"><p><strong>Panels sous pression</strong><br>Protégés comme des jurés, renouvelés à chaque fois</p><p><strong>Lassitude</strong><br>4 jours de vote max, 5 questions chacun</p><p><strong>Éléments non testés</strong><br>Partir de l’éprouvé ; avancer sur preuves</p></div>
 </div>
 
@@ -146,7 +146,7 @@ Gouvernance ouverte : par tous, pour tous
 <div><b>1 · Transparent</b>dépenses ouvertes, signaux d’alerte, Rapport sur le patrimoine national</div>
 <div><b>2 · Participatif</b>budgets citoyens, assemblées citoyennes</div>
 <div><b>3 · Fondé sur les propositions</b>Fiches de proposition, chiffrage indépendant, registre des prévisions</div>
-<div><b>4 · Guidé par les besoins</b>votes contraignants sur des plans, avec un parlement · <em>à tester</em></div>
+<div><b>4 · Guidé par les besoins</b>votes contraignants sur les grands projets nouveaux, avec un parlement · <em>à tester</em></div>
 <div><b>5 · Mené par les citoyens</b>plus de décisions directes des citoyens · <em>à tester</em></div>
 </div>
 <p class="small" style="margin-top:20px">Niveaux 1–3 : dès maintenant. Niveau 4 : après les preuves du niveau 3. Tout est réversible ; les droits fondamentaux restent.</p>

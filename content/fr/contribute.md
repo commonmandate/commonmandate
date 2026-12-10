@@ -35,6 +35,8 @@ Partagez le [manifeste](manifesto.html) avec une personne qui tient à son pays.
 
 Les pionniers sont des communes, des régions, des organismes publics et les responsables qui les dirigent, de toute famille politique, qui **testent un élément de Common Mandate dans la réalité** et publient les résultats.
 
+**Premier essai réel recommandé :** une commune d’environ 15 000 à 20 000 électeurs confrontée à un vrai problème budgétaire. Réunissez un panel citoyen tiré au sort pour examiner l’ensemble du budget, rédigez des Fiches de proposition pour les différentes options, et laissez les habitants voter sur un ou deux grands projets d’investissement. On n’apprend ce qui fonctionne qu’en le faisant, et un vrai problème donne à chacun une raison de participer.
+
 De bonnes premières expériences, qui ne nécessitent aucune révision constitutionnelle :
 
 | Expérience | Ce que vous faites | Niveau de maturité |
@@ -44,6 +46,7 @@ De bonnes premières expériences, qui ne nécessitent aucune révision constitu
 | Règle des biens publics | S’engager à ce qu’aucun bien public au-delà d’une valeur fixée ne soit vendu ou loué sans deux évaluations indépendantes, au moins trois candidats et un contrat publié | 1 |
 | Budget participatif | Laisser les habitants décider de l’usage de 5 à 10 % du budget d’investissement local | 2 |
 | Assemblée citoyenne | Réunir des habitants tirés au sort et rémunérés sur une question locale difficile, et s’engager à leur répondre publiquement | 2 |
+| Panel citoyen sur le budget | Demander à des habitants tirés au sort et rémunérés d’examiner l’ensemble du budget communal, et répondre publiquement à chacune de leurs recommandations | 2–3 |
 | Fiches de proposition | Exiger la Fiche de proposition à 12 rubriques pour les grandes décisions du conseil municipal, avec une estimation indépendante des coûts | 3 |
 
 Les petites communes (par exemple de moins de 10 000 habitants) peuvent adopter une forme allégée : une Fiche de proposition avec une estimation des coûts publiée, tranchée lors d’une assemblée publique des habitants, sans assemblées citoyennes ni panels d’examen.

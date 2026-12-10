@@ -62,13 +62,13 @@ machine: true
 
 <div class="pc">
 <div><b>做什么</b><span>急诊等候时间从 6 小时缩短到 2 小时以内</span></div>
-<div><b>怎么做</b><span>选项 C：开设 40 家晚间和周末营业的家庭医生诊所</span></div>
-<div><b>成本</b><span>启动费用 3000 万 + 每年 1000 万，另加 15% 的备用金</span></div>
-<div><b>由谁出钱</b><span>先从道路维修预算调拨，此后每名成年人每年缴纳约 8 的费用</span></div>
+<div><b>怎么做</b><span>选项 B：新建一座昼夜开放的紧急护理中心</span></div>
+<div><b>成本</b><span>建设 6000 万 + 15% 备用金；每年运营 900 万</span></div>
+<div><b>每人</b><span>一次性约 120，此后每年 18</span></div>
+<div><b>由谁出钱</b><span>20 年期地区贷款；运营费用列入卫生预算</span></div>
 <div><b>如果什么都不做</b><span>等候时间将增至约 8 小时。什么都不做同样要花钱。</span></div>
-<div><b>风险</b><span>难以招到医生。备用方案：提高夜班报酬。</span></div>
-<div><b>由谁衡量</b><span>地区统计局，每月公布</span></div>
-<div><b>相关利益</b><span>由一个医生协会撰写</span></div>
+<div><b>风险</b><span>工程延误、招聘。备用方案：分两期开放。</span></div>
+<div><b>相关利益</b><span>由医院董事会提出；投标方未参与</span></div>
 </div>
 
 ---
@@ -135,7 +135,7 @@ machine: true
 ## 可能出什么差错，以及我们的对策
 
 <div class="cols">
-<div class="box"><p><strong>权力转移到任命者手中</strong><br>多方任命，固定任期</p><p><strong>预算对不上</strong><br>年度上限；成本和资金来源放在同一个问题中</p><p><strong>投票率低时被少数人操控</strong><br>须在全体选民中获得足够支持，否则什么都不变</p></div>
+<div class="box"><p><strong>权力转移到任命者手中</strong><br>多方任命，固定任期</p><p><strong>预算对不上</strong><br>公民小组审议整个预算；年度上限</p><p><strong>投票率低时被少数人操控</strong><br>须在全体选民中获得足够支持，否则什么都不变</p></div>
 <div class="box"><p><strong>议事小组受到施压</strong><br>像陪审员一样受到保护，每次换一批人</p><p><strong>选民疲劳</strong><br>每年最多 4 个投票日，每次最多 5 个问题</p><p><strong>未经检验的部分</strong><br>从已验证的部分做起；以证据为门槛</p></div>
 </div>
 
@@ -146,7 +146,7 @@ machine: true
 <div><b>1 · 透明</b>公开支出，监测可疑迹象，国家资产报告</div>
 <div><b>2 · 参与</b>公民预算，公民议事会</div>
 <div><b>3 · 以提案为基础</b>提案卡，独立成本核算，预测记录</div>
-<div><b>4 · 以需求为导向</b>与议会并行，对计划进行有约束力的投票 · <em>有待检验</em></div>
+<div><b>4 · 以需求为导向</b>与议会并行，对重大新建项目进行有约束力的投票 · <em>有待检验</em></div>
 <div><b>5 · 由公民主导</b>由公民直接做出更多决定 · <em>有待检验</em></div>
 </div>
 <p class="small" style="margin-top:20px">第 1–3 级现在就可以开始。第 4 级只有在第 3 级证明有效之后才推行。每一步都可以撤回；基本权利始终保留。</p>

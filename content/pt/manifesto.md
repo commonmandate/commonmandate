@@ -44,22 +44,24 @@ Pense num país como uma casa de todos. Hoje entregamos as chaves de quatro em q
 Nada vai a votos sem uma **Ficha de Proposta**, uma espécie de rótulo nutricional das decisões públicas. Cada opção tem a sua ficha, e "deixar tudo como está" também. Veja uma opção de um exemplo de votação (aparecem os campos principais; a ficha completa tem 12):
 
 <div class="pcard">
-<div class="pc-head">OPÇÃO C: Reduzir os tempos de espera na urgência com uma rede de médicos de família</div>
+<div class="pc-head">OPÇÃO B: Construir um centro de atendimento urgente no norte da região</div>
 <dl>
 <dt>O quê</dt><dd>Tempo médio de espera na urgência baixa de 6 horas para menos de 2 horas</dd>
-<dt>Como</dt><dd>40 clínicas de médicos de família abertas à noite e nos fins de semana, para que quem tem problemas não urgentes não precise de ir à urgência</dd>
-<dt>Custo</dt><dd>30 milhões para a instalação, depois 10 milhões por ano, mais uma reserva de 15%, porque projetos semelhantes em outros lugares costumam custar mais do que o previsto</dd>
-<dt>Quem paga</dt><dd>Instalação: verba transferida do orçamento regional de manutenção de estradas, ao longo de dois anos. Funcionamento: uma taxa regional de cerca de 8 por ano por adulto.</dd>
-<dt>Por que razão agora</dt><dd>Todos os anos saem 8% dos profissionais da urgência. Cada ano de espera torna tudo mais caro.</dd>
-<dt>Quando</dt><dd>As primeiras clínicas abrem no prazo de 12 meses; resultados completos no prazo de 3 anos</dd>
+<dt>Como</dt><dd>Um novo centro de atendimento urgente, aberto dia e noite, para lesões e doenças que não põem a vida em risco, construído num terreno que já pertence à região</dd>
+<dt>Custo</dt><dd>60 milhões para a construção, mais uma reserva de 15%, porque edifícios semelhantes costumam custar mais do que o previsto. Depois, 9 milhões por ano para o funcionamento. Numa região de 500 000 habitantes: cerca de 120 por pessoa uma única vez, depois 18 por ano.</dd>
+<dt>Quem paga</dt><dd>Construção: um empréstimo regional a 20 anos, reembolsado com cerca de 7 por pessoa por ano. Funcionamento: verba reservada no orçamento regional da saúde, dentro do limite de despesa deste ano.</dd>
+<dt>Por que razão agora</dt><dd>O serviço de urgência funciona muito acima da sua capacidade e todos os anos saem 8% dos seus profissionais. Cada ano de espera torna tudo mais caro.</dd>
+<dt>Quando</dt><dd>A construção começa no próximo ano; o centro abre no prazo de 3 anos</dd>
 <dt>Se nada fizermos</dt><dd>A espera sobe para cerca de 8 horas no prazo de 3 anos. Não fazer nada também custa dinheiro.</dd>
-<dt>Riscos</dt><dd>As clínicas podem ter dificuldade em contratar médicos. Alerta precoce: vagas ainda não preenchidas após 6 meses. Alternativa: salários mais altos nos turnos da noite.</dd>
+<dt>Riscos</dt><dd>Atrasos na obra e contratação de pessoal. Alerta precoce: nenhuma licença de construção no prazo de 6 meses, ou vagas ainda não preenchidas 3 meses antes da abertura. Alternativa: abrir em duas fases.</dd>
 <dt>Medido por</dt><dd>O instituto regional de estatística, com publicação mensal</dd>
-<dt>Interesses</dt><dd>Escrito por uma associação de médicos, cujos membros poderiam trabalhar nas clínicas</dd>
+<dt>Interesses</dt><dd>Proposto pela administração do hospital regional. Nenhuma empresa que possa concorrer à obra participou na sua redação.</dd>
 </dl>
 </div>
 
-<p class="small">Na mesma votação: Opção A (duas novas unidades de urgência), Opção B (salários mais altos para preencher 300 vagas) e deixar tudo como está. Cada uma tem a sua ficha.</p>
+<p class="small">Na mesma votação: Opção A (ampliar o serviço de urgência existente) e deixar tudo como está. Cada uma tem a sua ficha.</p>
+
+**Por que razão votar um edifício, e não todo o orçamento?** As votações funcionam melhor para grandes projetos novos, com um preço claro por pessoa. Gerir um orçamento exige uma visão de conjunto: uma série de trocas separadas, como "mais médicos, pagos com menos reparações de estradas", pode abrir buracos que ninguém quis. Por isso, todos os anos um painel de cidadãos sorteados analisa a fundo **todo o orçamento**, e o conselho eleito tem de responder publicamente a cada uma das suas recomendações.
 
 As linhas **por que razão agora** e **quando** existem para que as decisões difíceis possam ser explicadas com honestidade, e para que os slogans não possam substituir os planos. Cada previsão de uma ficha fica guardada e é mais tarde comparada com o que realmente aconteceu, à vista de todos.
 
@@ -103,7 +105,7 @@ Uma lista curta de direitos básicos, como a igualdade, a liberdade de expressã
 
 ## O que pede a cada um
 
-- **Alguns dias de votação por ano**, nunca mais de quatro, com no máximo cinco perguntas cada. Isto significa que os cidadãos decidem diretamente até cerca de vinte grandes questões por ano; os representantes eleitos tratam do resto, dentro dessas decisões.
+- **Alguns dias de votação por ano**, nunca mais de quatro, com no máximo cinco perguntas cada. Isto significa que os cidadãos decidem diretamente um punhado de grandes projetos por ano; painéis sorteados estudam o orçamento e as questões mais difíceis; os representantes eleitos tratam do resto, à vista de todos.
 - **Ler as fichas e os resumos** das questões que lhe interessam.
 - **Talvez ser sorteado** para um painel de cidadãos: alguns dias de serviço público pago, como fazer parte de um júri, com o emprego protegido.
 
@@ -112,10 +114,10 @@ Uma lista curta de direitos básicos, como a igualdade, a liberdade de expressã
 Preferimos dizer isto nós mesmos antes que os críticos o descubram:
 
 - **O poder pode passar para quem nomeia os novos órgãos.** Por isso, nenhum cargo poderoso é nomeado por uma só pessoa ou entidade, e todos os cargos têm mandatos fixos e quem os ocupa pode ser afastado em caso de má conduta.
-- **As votações podem somar um orçamento que ninguém consegue pagar.** Por isso, cada ano começa com um limite de despesa, e a despesa e o seu financiamento são sempre decididos como uma só questão.
+- **As votações podem somar um orçamento que ninguém consegue pagar.** Por isso, todos os anos um painel de cidadãos analisa primeiro todo o orçamento, há um limite de despesa, e a despesa e o seu financiamento são sempre decididos como uma só questão.
 - **Pequenos grupos organizados podem ganhar com baixa participação.** Por isso, uma mudança precisa de apoio suficiente entre todos os eleitores inscritos, e não apenas entre os que foram votar. Se não tiver esse apoio, nada muda. Um bem público não pode ser vendido dessa forma.
 - **Os painéis sorteados podem ser pressionados ou subornados.** Por isso, os membros são protegidos como os jurados, mudam a cada questão e não podem impedir que uma opção vá a votos.
-- **As pessoas podem simplesmente ficar cansadas de votar.** Por isso, o número de dias de votação e de perguntas tem um limite.
+- **As pessoas podem simplesmente ficar cansadas de votar, ou votar sem ler.** Por isso, o número de dias de votação e de perguntas tem um limite, e as votações gerais ficam reservadas a grandes projetos concretos, fáceis de compreender. As escolhas mais difíceis vão para painéis sorteados, cujos membros têm tempo para as estudar.
 
 Algumas partes do Common Mandate nunca foram experimentadas em nenhum lugar. É por isso que começa pelas partes que já foram, e só avança quando os resultados o justificam.
 

@@ -44,22 +44,24 @@ Stellen Sie sich ein Land wie ein gemeinsames Zuhause vor. Heute geben wir alle 
 Nichts kommt auf Ihren Stimmzettel ohne eine **Vorschlagskarte**, eine Art Nährwerttabelle für öffentliche Entscheidungen. Jede Option bekommt ihre eigene Karte, auch „alles beim Alten lassen“. Hier ist eine Option aus einer Beispielabstimmung (gezeigt werden die wichtigsten Felder; die vollständige Karte hat 12):
 
 <div class="pcard">
-<div class="pc-head">OPTION C: Wartezeiten in der Notaufnahme durch ein Netz von Hausarztpraxen verkürzen</div>
+<div class="pc-head">OPTION B: Ein Notfallzentrum im Norden der Region bauen</div>
 <dl>
 <dt>Was</dt><dd>Durchschnittliche Wartezeit in der Notaufnahme sinkt von 6 Stunden auf unter 2 Stunden</dd>
-<dt>Wie</dt><dd>40 Hausarztpraxen haben abends und am Wochenende geöffnet, damit Menschen mit nicht dringenden Beschwerden nicht in die Notaufnahme müssen</dd>
-<dt>Kosten</dt><dd>30 Millionen für den Aufbau, danach 10 Millionen pro Jahr, plus 15 % Reserve, weil ähnliche Projekte anderswo meist teurer werden als geplant</dd>
-<dt>Bezahlt durch</dt><dd>Aufbau: über zwei Jahre umgeschichtet aus dem regionalen Budget für Straßenreparaturen. Laufende Kosten: eine regionale Abgabe von etwa 8 pro Jahr und erwachsener Person.</dd>
-<dt>Warum jetzt</dt><dd>Das Personal der Notaufnahmen geht mit 8 % pro Jahr verloren. Jedes Jahr des Wartens macht es teurer.</dd>
-<dt>Wann</dt><dd>Erste Praxen öffnen innerhalb von 12 Monaten; vollständige Ergebnisse innerhalb von 3 Jahren</dd>
+<dt>Wie</dt><dd>Ein neues Notfallzentrum, Tag und Nacht geöffnet, für Verletzungen und Erkrankungen, die nicht lebensbedrohlich sind, gebaut auf einem Grundstück, das der Region bereits gehört</dd>
+<dt>Kosten</dt><dd>60 Millionen für den Bau, plus 15 % Reserve, weil ähnliche Gebäude meist teurer werden als geplant. Danach 9 Millionen pro Jahr für den Betrieb. Bei einer Region mit 500.000 Menschen: etwa 120 pro Person einmalig, danach 18 pro Jahr.</dd>
+<dt>Bezahlt durch</dt><dd>Bau: ein regionaler Kredit über 20 Jahre, zurückgezahlt mit etwa 7 pro Person und Jahr. Laufende Kosten: im regionalen Gesundheitsbudget reserviert, innerhalb der diesjährigen Ausgabenobergrenze.</dd>
+<dt>Warum jetzt</dt><dd>Die Notaufnahme arbeitet weit über ihrer Kapazität, und ihr Personal geht mit 8 % pro Jahr verloren. Jedes Jahr des Wartens macht es teurer.</dd>
+<dt>Wann</dt><dd>Baubeginn im nächsten Jahr; das Zentrum öffnet innerhalb von 3 Jahren</dd>
 <dt>Wenn wir nichts tun</dt><dd>Die Wartezeiten steigen innerhalb von 3 Jahren auf etwa 8 Stunden. Auch Nichtstun kostet Geld.</dd>
-<dt>Risiken</dt><dd>Die Praxen finden möglicherweise schwer Ärztinnen und Ärzte. Frühwarnzeichen: Stellen nach 6 Monaten noch unbesetzt. Ausweichlösung: höhere Bezahlung für Abendschichten.</dd>
+<dt>Risiken</dt><dd>Bauverzögerungen und die Suche nach Personal. Frühwarnzeichen: keine Baugenehmigung innerhalb von 6 Monaten oder Stellen 3 Monate vor der Eröffnung noch unbesetzt. Ausweichlösung: Eröffnung in zwei Phasen.</dd>
 <dt>Gemessen von</dt><dd>Dem regionalen Statistikamt, monatlich veröffentlicht</dd>
-<dt>Interessen</dt><dd>Verfasst von einem Ärzteverband, dessen Mitglieder in den Praxen arbeiten könnten</dd>
+<dt>Interessen</dt><dd>Vorgeschlagen vom Vorstand des regionalen Krankenhauses. Kein Unternehmen, das sich um den Bau bewerben könnte, hat am Text mitgewirkt.</dd>
 </dl>
 </div>
 
-<p class="small">Auf demselben Stimmzettel: Option A (zwei neue Notaufnahmen), Option B (höhere Bezahlung, um 300 unbesetzte Stellen zu füllen) und „alles beim Alten lassen“. Jede hat ihre eigene Karte.</p>
+<p class="small">Auf demselben Stimmzettel: Option A (die bestehende Notaufnahme vergrößern) und „alles beim Alten lassen“. Jede hat ihre eigene Karte.</p>
+
+**Warum über ein Gebäude abstimmen und nicht über den ganzen Haushalt?** Abstimmungen funktionieren am besten bei großen, neuen Projekten mit einem klaren Preis pro Person. Einen Haushalt zu führen braucht den Blick auf das Ganze: Eine Reihe einzelner Umschichtungen wie „mehr Ärztinnen und Ärzte, bezahlt durch weniger Straßenreparaturen“ kann Löcher reißen, die niemand wollte. Deshalb prüft jedes Jahr ein ausgeloster Bürgerrat den **gesamten Haushalt** gründlich, und der gewählte Rat muss jede seiner Empfehlungen öffentlich beantworten.
 
 Die Zeilen **Warum jetzt** und **Wann** gibt es, damit schwierige Entscheidungen ehrlich erklärt werden können und Parolen keine Pläne ersetzen. Jede Prognose auf einer Karte wird festgehalten und später für alle sichtbar mit dem verglichen, was tatsächlich geschehen ist.
 
@@ -103,7 +105,7 @@ Eine kurze Liste von Grundrechten, wie Gleichheit, Meinungs- und Religionsfreihe
 
 ## Was es von Ihnen verlangt
 
-- **Ein paar Abstimmungstage im Jahr**, nie mehr als vier, mit jeweils höchstens fünf Fragen. Die Bürgerinnen und Bürger entscheiden also direkt über bis zu etwa zwanzig große Fragen im Jahr; gewählte Abgeordnete erledigen den Rest, im Rahmen dieser Entscheidungen.
+- **Ein paar Abstimmungstage im Jahr**, nie mehr als vier, mit jeweils höchstens fünf Fragen. Die Bürgerinnen und Bürger entscheiden also direkt über eine Handvoll großer Projekte im Jahr; ausgeloste Bürgerräte befassen sich eingehend mit dem Haushalt und den schwierigsten Fragen; gewählte Abgeordnete erledigen den Rest, in aller Öffentlichkeit.
 - **Die Karten und Zusammenfassungen lesen** zu den Fragen, die Ihnen wichtig sind.
 - **Vielleicht ausgelost werden** für einen Bürgerrat: ein paar Tage bezahlter öffentlicher Dienst, wie bei Geschworenen, wobei Ihr Arbeitsplatz geschützt ist.
 
@@ -112,10 +114,10 @@ Eine kurze Liste von Grundrechten, wie Gleichheit, Meinungs- und Religionsfreihe
 Wir sagen das lieber selbst, als dass Kritiker es aufdecken:
 
 - **Macht könnte zu denen wandern, die die neuen Stellen besetzen.** Deshalb wird kein mächtiges Amt von einer einzigen Stelle besetzt, und jedes Amt hat feste Amtszeiten und kann bei Fehlverhalten abberufen werden.
-- **Abstimmungen könnten sich zu einem Haushalt summieren, den niemand bezahlen kann.** Deshalb beginnt jedes Jahr mit einer Ausgabenobergrenze, und über Ausgaben und ihre Finanzierung wird immer in einer einzigen Frage entschieden.
+- **Abstimmungen könnten sich zu einem Haushalt summieren, den niemand bezahlen kann.** Deshalb prüft jedes Jahr zuerst ein Bürgerrat den gesamten Haushalt, es gibt eine Ausgabenobergrenze, und über Ausgaben und ihre Finanzierung wird immer in einer einzigen Frage entschieden.
 - **Kleine, organisierte Gruppen könnten bei niedriger Beteiligung gewinnen.** Deshalb braucht eine Änderung genug Unterstützung von allen Stimmberechtigten, nicht nur von denen, die abgestimmt haben. Bekommt sie diese nicht, ändert sich nichts. Öffentliches Eigentum kann auf diesem Weg nicht verkauft werden.
 - **Ausgeloste Bürgerräte könnten unter Druck gesetzt oder bestochen werden.** Deshalb sind die Mitglieder wie Geschworene geschützt, sie wechseln bei jeder Frage, und sie können keine Option vom Stimmzettel fernhalten.
-- **Die Menschen könnten des Abstimmens einfach müde werden.** Deshalb ist die Zahl der Abstimmungstage und Fragen begrenzt.
+- **Die Menschen könnten des Abstimmens einfach müde werden oder abstimmen, ohne zu lesen.** Deshalb ist die Zahl der Abstimmungstage und Fragen begrenzt, und allgemeine Abstimmungen bleiben großen, konkreten Projekten vorbehalten, die leicht zu erfassen sind. Schwierigere Abwägungen gehen an ausgeloste Bürgerräte, deren Mitglieder die Zeit haben, sich damit zu befassen.
 
 Manche Teile von Common Mandate wurden noch nirgendwo erprobt. Deshalb beginnt es mit den Teilen, die erprobt wurden, und geht nur weiter, wenn die Belege dafür sprechen.
 
